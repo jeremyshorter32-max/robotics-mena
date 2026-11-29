@@ -1,0 +1,1081 @@
+{
+  "week": "2026-w49",
+  "theme": "Signed vs running: the week's MoUs and trials, and the GITEX run-up",
+  "notes": "Built by the 17:37 fallback run (no hand-off from the brief run). Brief: branch brief/2026-w49 (PR #33), archived as data/briefs/2026-w48.json, published Mon 30 Nov. Theme: signed vs running. Four of the five brief stories are MoUs or trials, so the data slots show how the 72 deployment records split by kind (37 new deployments, 19 rollouts, 16 new entrants, 29 Nov). Brief expansions: Qatar (LI Tue, IG Tue, X Tue 09:00, Reddit Sat), Pudu (X Tue 17:00), SPARK/Keeta (X Wed 17:00), Saudi lunar rover (X Thu 09:00, IG Thu), CaoCao (X Fri 11:00). Launch-2026 campaign posts copied with their ids: LI Thu and X Thu GITEX previews, IG Sat UAE numbers (refreshed 29 Nov: 85 companies, 32 deployments), X Sun eve and the Reddit Sun megathread. GITEX dates corrected from gitex.com: 7 Dec at DWTC, 8 to 11 Dec at Expo City Dubai; the old /gitex-global-2026 source URL returns 404, replaced with gitex.com. Brief photos (company press images, cleared in social/images.json) are on the unmerged brief branch under media/brief/; they appear on the site once PR #33 is merged. Experiment: Instagram Reel first frame repeated from w48, number (Tue) vs question (Thu).",
+  "open_slots": [],
+  "posts": [
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-li-signals",
+      "platform": "linkedin",
+      "format": "document",
+      "pillar": "signals",
+      "slot": "2026-11-30T08:30+04:00",
+      "text": "Four of this week's five MENA robotics signals are agreements to test, not robots at work. Qatar is the exception: its robotaxis move to phase two.\n\nThis week's 5 verified signals (22 to 27 Nov):\n▸ Qatar: the Ministry of Transport and Mowasalat (Karwa) start phase two of the robotaxi trial: two Level 4 cars for 12 months on mapped Doha routes, after nearly 1 million autonomous km in phase one\n▸ UAE: Geely's CaoCao signs an MoU with the Ras Al Khaimah Transport Authority to pilot robotaxis, with K2's operator LUMO\n▸ UAE: Keeta Drone and Sharjah's SPARK research park agree to explore drone-delivery trials and aerial corridors\n▸ UAE: Aldar's Khidmah and Pudu Robotics sign an MoU to explore more robots in facilities management\n▸ Saudi Arabia: the Saudi Space Agency picks Lunar Outpost to co-develop a lunar rover prototype, with some of the work in the Kingdom\n\nSwipe for the detail. Sources in the comments.\n\n#Robotics #Qatar #UAE #SaudiArabia #AutonomousVehicles",
+      "first_comment": "Sources: The Peninsula (Qatar robotaxis, 22 Nov) https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs\nGasgoo (CaoCao and RAKTA, 25 Nov) https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704\nSPARK release on Zawya (Keeta Drone, 24 Nov) https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024\nPudu Robotics release (Khidmah, 27 Nov) https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html\nLunar Outpost release (Saudi Space Agency, 24 Nov) https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255\n\nThe weekly brief: https://roboticsmena.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w49#brief",
+      "tags": [
+        "Mowasalat (Karwa)",
+        "Ministry of Transport Qatar",
+        "CaoCao",
+        "Ras Al Khaimah Transport Authority",
+        "Keeta Drone",
+        "SPARK (Sharjah Research, Technology and Innovation Park)",
+        "Pudu Robotics",
+        "Khidmah",
+        "Saudi Space Agency",
+        "Lunar Outpost (pick the company pages from LinkedIn's list)"
+      ],
+      "cards": [
+        {
+          "template": "cover",
+          "size": "portrait",
+          "kicker": "Weekly brief · 30 Nov",
+          "title": "Signed, **not yet running**",
+          "body": "Five verified signals from 22 to 27 November.",
+          "foot": "Swipe →",
+          "images": [
+            "/media/brief/qatar-robotaxi-phase2.jpg",
+            "/media/brief/caocao-rakta-mou.jpg",
+            "/media/brief/spark-keeta-sharjah.jpg",
+            "/media/brief/ssa-lunar-outpost.jpg"
+          ]
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "Qatar · Mobility",
+          "title": "Doha's robotaxis move to phase two",
+          "body": "Two Level 4 robotaxis for 12 months on mapped routes, after phase one logged nearly 1 million autonomous km.",
+          "foot": "Source: The Peninsula, 22 Nov 2026",
+          "page": "1/5",
+          "image": "/media/brief/qatar-robotaxi-phase2.jpg",
+          "caption": true
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "UAE · Mobility",
+          "title": "CaoCao signs up to pilot robotaxis in Ras Al Khaimah",
+          "body": "An MoU with RAKTA for trials in designated zones, with K2's operator LUMO. No fleet size or start date yet.",
+          "foot": "Source: Gasgoo, 25 Nov 2026",
+          "page": "2/5",
+          "image": "/media/brief/caocao-rakta-mou.jpg"
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "UAE · Delivery",
+          "title": "Keeta Drone heads to Sharjah",
+          "body": "An MoU with the SPARK research park to explore proof-of-concept trials and aerial delivery corridors. No trial date yet.",
+          "foot": "Source: SPARK via Zawya, 24 Nov 2026",
+          "page": "3/5",
+          "image": "/media/brief/spark-keeta-sharjah.jpg"
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "UAE · Facilities",
+          "title": "Khidmah and Pudu agree to bring in more robots",
+          "body": "Aldar's facilities-management arm will explore more Pudu deployments across homes, retail, hospitality and community sites.",
+          "foot": "Source: Pudu Robotics, 27 Nov 2026",
+          "page": "4/5",
+          "image": "/media/brief/pudu-khidmah-mou.jpg"
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "Saudi Arabia · Space",
+          "title": "Saudi Space Agency picks Lunar Outpost for a rover prototype",
+          "body": "Saudi engineers join design, integration and testing, with some of the work done in the Kingdom.",
+          "foot": "Source: Lunar Outpost, 24 Nov 2026",
+          "page": "5/5",
+          "image": "/media/brief/ssa-lunar-outpost.jpg"
+        },
+        {
+          "template": "cta",
+          "size": "portrait",
+          "title": "Get 5 verified signals every Monday",
+          "body": "Follow Robotics MENA and join the weekly brief at roboticsmena.com",
+          "images": [
+            "/media/brief/qatar-robotaxi-phase2.jpg",
+            "/media/brief/caocao-rakta-mou.jpg",
+            "/media/brief/spark-keeta-sharjah.jpg",
+            "/media/brief/ssa-lunar-outpost.jpg"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        },
+        {
+          "name": "Gasgoo",
+          "url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704"
+        },
+        {
+          "name": "SPARK press release (Zawya)",
+          "url": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024"
+        },
+        {
+          "name": "Pudu Robotics press release (PR Newswire)",
+          "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html"
+        },
+        {
+          "name": "Lunar Outpost press release (GlobeNewswire, via The Manila Times)",
+          "url": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-li-doha-robotaxis",
+      "brief": "qatar-robotaxi-phase-two",
+      "platform": "linkedin",
+      "format": "image",
+      "pillar": "deployment",
+      "slot": "2026-12-01T08:30+04:00",
+      "text": "Deployment of the week: Level 4 robotaxis on Doha's streets, now in phase two.\n\n▸ Who: Qatar's Ministry of Transport with Mowasalat (Karwa)\n▸ What: two electric Level 4 robotaxis for 12 months on mapped routes past Old Doha Port, the Museum of Islamic Art, Souq Waqif and West Bay\n▸ Since: phase two announced on 22 Nov 2026\n▸ Phase one: nearly 1 million km in autonomous mode, against a 500,000 km goal\n▸ Safety: remote operators in a control centre, and a supervisor in the front passenger seat, not the driver's\n\nWhy it matters: Doha is moving towards driverless service step by step, and it has the distance logged to back each step.\n\nWe first recorded Doha's robotaxis in September 2026, when Pony.ai and Karwa showed driverless rides at the AEMOB forum. We're back because of the 22 Nov phase-two announcement. When do you expect the supervisor to leave the car?\n\nIt's one of 72 verified deployments in our database. Full record in the comments.\n\n#Robotics #Qatar #Robotaxi #AutonomousVehicles",
+      "first_comment": "The Doha robotaxi record: https://roboticsmena.com/database?tab=deployments&id=d24&utm_source=linkedin&utm_medium=social&utm_campaign=2026-w49\nSource: The Peninsula (Qatar Ministry of Transport), 22 Nov 2026, https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs",
+      "tags": [
+        "Mowasalat (Karwa)",
+        "Ministry of Transport Qatar"
+      ],
+      "cards": [
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "Deployment of the week · Qatar",
+          "title": "Doha's robotaxis move to **phase two**",
+          "body": "Two Level 4 cars, 12 months, mapped routes from Old Doha Port to West Bay. Phase one: nearly 1 million autonomous km.",
+          "foot": "Source: The Peninsula (Ministry of Transport), 22 Nov 2026",
+          "image": "/media/brief/qatar-robotaxi-phase2.jpg",
+          "caption": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        },
+        {
+          "name": "Robotics MENA database",
+          "url": "https://roboticsmena.com/database?tab=deployments"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-li-kinds",
+      "platform": "linkedin",
+      "format": "image",
+      "pillar": "data",
+      "slot": "2026-12-02T08:30+04:00",
+      "text": "72 verified robot deployments in our database. Just over half are new robots put to work.\n\nHow the 72 records split (29 Nov):\n▸ 37 new deployments: robots starting work at a site\n▸ 19 rollouts: an existing operation growing, with more robots, routes or sites\n▸ 16 new entrants: a company arriving through a showroom, a factory, a distributor or an MoU\n\nThe two newest entrants came last week: CaoCao's robotaxi MoU in Ras Al Khaimah and Keeta Drone's delivery MoU in Sharjah.\n\nAn MoU is a start, not a deployment. Watch which of the 16 turn into robots at work.\n\nRecords and sources in the comments.\n\n#Robotics #MENA #Automation #Data",
+      "first_comment": "Every record, filterable by kind: https://roboticsmena.com/database?tab=deployments&utm_source=linkedin&utm_medium=social&utm_campaign=2026-w49\nSource: roboticsmena.com database, 29 Nov 2026",
+      "cards": [
+        {
+          "template": "bars",
+          "size": "portrait",
+          "kicker": "72 verified deployments",
+          "title": "Robots at work, rollouts and **new entrants**",
+          "rows": [
+            {
+              "label": "New deployments",
+              "value": 37
+            },
+            {
+              "label": "Rollouts",
+              "value": 19
+            },
+            {
+              "label": "New entrants",
+              "value": 16
+            }
+          ],
+          "body": "New entrants include showrooms, factories, distributors and MoUs.",
+          "foot": "Source: roboticsmena.com, 29 Nov 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Robotics MENA database",
+          "url": "https://roboticsmena.com/database?tab=deployments"
+        },
+        {
+          "name": "Gasgoo",
+          "url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704"
+        },
+        {
+          "name": "SPARK press release (Zawya)",
+          "url": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-li-poll",
+      "platform": "linkedin",
+      "format": "poll",
+      "pillar": "community",
+      "slot": "2026-12-04T08:30+04:00",
+      "text": "Four pilots and agreements from the last two weeks. Which becomes a paid, everyday service first?\n\n▸ Doha: two Level 4 robotaxis in a 12-month phase-two trial (Ministry of Transport and Karwa)\n▸ Ras Al Khaimah: CaoCao's robotaxi MoU with RAKTA\n▸ Sharjah: Keeta Drone's delivery-trial MoU with SPARK\n▸ UAE: Khidmah's MoU with Pudu for more robots in the buildings it manages\n\nVote, and tell us in the comments what you'd need to see first.\n\n#Robotics #Robotaxi #Drones #GCC",
+      "poll": {
+        "question": "Which becomes a paid service first?",
+        "options": [
+          "Doha robotaxis",
+          "Ras Al Khaimah robotaxis",
+          "Sharjah drone delivery",
+          "Khidmah's Pudu robots"
+        ]
+      },
+      "tags": [
+        "Mowasalat (Karwa)",
+        "CaoCao",
+        "Ras Al Khaimah Transport Authority",
+        "Keeta Drone",
+        "SPARK",
+        "Khidmah",
+        "Pudu Robotics"
+      ],
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        },
+        {
+          "name": "Gasgoo",
+          "url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704"
+        },
+        {
+          "name": "SPARK press release (Zawya)",
+          "url": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024"
+        },
+        {
+          "name": "Pudu Robotics press release (PR Newswire)",
+          "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-ig-signals",
+      "platform": "instagram",
+      "format": "carousel",
+      "pillar": "signals",
+      "slot": "2026-11-30T19:30+04:00",
+      "text": "Signed, not yet running: this week's 5 MENA robotics signals. 🤖\n\nQatar's robotaxis start phase two after nearly 1 million autonomous km. The other four are agreements to test: robotaxis in Ras Al Khaimah, delivery drones in Sharjah, more Pudu robots in Aldar's buildings and a Saudi lunar rover prototype.\n\nSwipe for the detail. Sources on every slide; the full brief is on our site, link in bio.\n\n#robotics #qatar #uae #saudiarabia #robotaxi #drones #doha #rasalkhaimah",
+      "tags": [
+        "Collab or tag only once confirmed in social/handles.json: Karwa, CaoCao, Keeta Drone, SPARK, Pudu Robotics, Saudi Space Agency, Lunar Outpost"
+      ],
+      "cards": [
+        {
+          "template": "cover",
+          "size": "portrait",
+          "kicker": "Weekly brief · 30 Nov",
+          "title": "Signed, **not yet running**",
+          "body": "Five verified signals from 22 to 27 November.",
+          "foot": "Swipe →",
+          "images": [
+            "/media/brief/qatar-robotaxi-phase2.jpg",
+            "/media/brief/caocao-rakta-mou.jpg",
+            "/media/brief/spark-keeta-sharjah.jpg",
+            "/media/brief/ssa-lunar-outpost.jpg"
+          ]
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "Qatar · Mobility",
+          "title": "Doha's robotaxis move to phase two",
+          "body": "Two Level 4 robotaxis for 12 months on mapped routes, after phase one logged nearly 1 million autonomous km.",
+          "foot": "Source: The Peninsula, 22 Nov 2026",
+          "page": "1/5",
+          "image": "/media/brief/qatar-robotaxi-phase2.jpg",
+          "caption": true
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "UAE · Mobility",
+          "title": "CaoCao signs up to pilot robotaxis in Ras Al Khaimah",
+          "body": "An MoU with RAKTA for trials in designated zones, with K2's operator LUMO. No fleet size or start date yet.",
+          "foot": "Source: Gasgoo, 25 Nov 2026",
+          "page": "2/5",
+          "image": "/media/brief/caocao-rakta-mou.jpg"
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "UAE · Delivery",
+          "title": "Keeta Drone heads to Sharjah",
+          "body": "An MoU with the SPARK research park to explore proof-of-concept trials and aerial delivery corridors. No trial date yet.",
+          "foot": "Source: SPARK via Zawya, 24 Nov 2026",
+          "page": "3/5",
+          "image": "/media/brief/spark-keeta-sharjah.jpg"
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "UAE · Facilities",
+          "title": "Khidmah and Pudu agree to bring in more robots",
+          "body": "Aldar's facilities-management arm will explore more Pudu deployments across homes, retail, hospitality and community sites.",
+          "foot": "Source: Pudu Robotics, 27 Nov 2026",
+          "page": "4/5",
+          "image": "/media/brief/pudu-khidmah-mou.jpg"
+        },
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "Saudi Arabia · Space",
+          "title": "Saudi Space Agency picks Lunar Outpost for a rover prototype",
+          "body": "Saudi engineers join design, integration and testing, with some of the work done in the Kingdom.",
+          "foot": "Source: Lunar Outpost, 24 Nov 2026",
+          "page": "5/5",
+          "image": "/media/brief/ssa-lunar-outpost.jpg"
+        },
+        {
+          "template": "cta",
+          "size": "portrait",
+          "title": "Get 5 verified signals every Monday",
+          "body": "Follow Robotics MENA and join the weekly brief at roboticsmena.com",
+          "images": [
+            "/media/brief/qatar-robotaxi-phase2.jpg",
+            "/media/brief/caocao-rakta-mou.jpg",
+            "/media/brief/spark-keeta-sharjah.jpg",
+            "/media/brief/ssa-lunar-outpost.jpg"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        },
+        {
+          "name": "Gasgoo",
+          "url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704"
+        },
+        {
+          "name": "SPARK press release (Zawya)",
+          "url": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024"
+        },
+        {
+          "name": "Pudu Robotics press release (PR Newswire)",
+          "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html"
+        },
+        {
+          "name": "Lunar Outpost press release (GlobeNewswire, via The Manila Times)",
+          "url": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-ig-doha-reel",
+      "brief": "qatar-robotaxi-phase-two",
+      "platform": "instagram",
+      "format": "reel",
+      "pillar": "deployment",
+      "slot": "2026-12-01T19:30+04:00",
+      "text": "Nearly 1,000,000 km in autonomous mode. 🚕\n\nThat's what phase one of Qatar's robotaxi trial logged, against a 500,000 km goal. Now the Ministry of Transport and Mowasalat (Karwa) start phase two: two Level 4 electric robotaxis for 12 months on mapped Doha routes, with a supervisor in the front passenger seat rather than the driver's.\n\nWould you ride? Tell us below. Full record: link in bio.\n\n#robotics #qatar #doha #robotaxi #selfdriving #autonomousvehicles #karwa",
+      "media_note": "Experiment arm A (number in the first frame): keep the \"1,000,000 km\" frame first. Add a trending audio track in the Instagram app before posting.",
+      "tags": [
+        "Mowasalat (Karwa): tag as collaborator only once its Instagram handle is confirmed (not in social/handles.json yet)"
+      ],
+      "cards": [
+        {
+          "template": "cover",
+          "size": "story",
+          "kicker": "Deployment of the week · Qatar",
+          "title": "Nearly **1,000,000 km** in autonomous mode",
+          "image": "/media/brief/qatar-robotaxi-phase2.jpg",
+          "caption": true
+        },
+        {
+          "template": "stat",
+          "size": "story",
+          "kicker": "Phase one",
+          "value": "500,000 km",
+          "label": "was the goal. The robotaxis came close to double.",
+          "foot": "Source: The Peninsula, 22 Nov 2026"
+        },
+        {
+          "template": "signal",
+          "size": "story",
+          "kicker": "Phase two · from 22 Nov 2026",
+          "title": "Two Level 4 robotaxis, 12 months",
+          "body": "Mapped routes from Old Doha Port and Souq Waqif to West Bay.",
+          "foot": "Source: The Peninsula, 22 Nov 2026",
+          "image": "/media/companies/pony-ai.jpg",
+          "caption": true
+        },
+        {
+          "template": "cta",
+          "size": "story",
+          "title": "Would you ride with a supervisor in the passenger seat?",
+          "body": "Tell us in the comments.",
+          "handles": "@roboticsmena",
+          "images": [
+            "/media/brief/qatar-robotaxi-phase2.jpg",
+            "/media/companies/pony-ai.jpg",
+            "/media/brief/caocao-rakta-mou.jpg",
+            "/media/social/uber-dubai-robotaxis.jpg"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-ig-moon-rover-reel",
+      "brief": "ssa-lunar-outpost-rover",
+      "platform": "instagram",
+      "format": "reel",
+      "pillar": "explainer",
+      "slot": "2026-12-03T19:30+04:00",
+      "text": "Why is Saudi Arabia building a Moon rover? 🌕\n\nOn 24 Nov, Lunar Outpost said the Saudi Space Agency had picked it to co-develop an engineering prototype for lunar rover technology. Saudi engineers work alongside the US rover maker through design, integration and testing, with some of the work done in the Kingdom.\n\nThe point is skills in robotic mobility and systems integration, not a launch date.\n\nWhat should the region's engineers build next? Tell us below.\n\n#saudiarabia #space #moon #rover #robotics #engineering #saudivision2030",
+      "media_note": "Experiment arm B (question in the first frame): keep the \"Why is Saudi Arabia building a Moon rover?\" frame first. Add a trending audio track in the Instagram app before posting.",
+      "tags": [
+        "Saudi Space Agency and Lunar Outpost: tag only once their Instagram handles are confirmed (not in social/handles.json yet)"
+      ],
+      "cards": [
+        {
+          "template": "cover",
+          "size": "story",
+          "kicker": "Explainer · Saudi Arabia",
+          "title": "Why is Saudi Arabia building a **Moon rover**?",
+          "image": "/media/brief/ssa-lunar-outpost.jpg"
+        },
+        {
+          "template": "signal",
+          "size": "story",
+          "kicker": "24 Nov 2026",
+          "title": "The Saudi Space Agency picks Lunar Outpost",
+          "body": "The US rover maker will co-develop an engineering prototype.",
+          "foot": "Source: Lunar Outpost, 24 Nov 2026"
+        },
+        {
+          "template": "signal",
+          "size": "story",
+          "kicker": "Who does the work",
+          "title": "Saudi engineers on the team",
+          "body": "Design, integration and testing, some of it in the Kingdom.",
+          "foot": "Source: Lunar Outpost, 24 Nov 2026"
+        },
+        {
+          "template": "signal",
+          "size": "story",
+          "kicker": "Why",
+          "title": "Skills, not a launch date",
+          "body": "Robotic mobility and systems integration, built at home.",
+          "foot": "Source: Lunar Outpost, 24 Nov 2026"
+        },
+        {
+          "template": "cta",
+          "size": "story",
+          "title": "What should the region's engineers build next?",
+          "body": "Tell us in the comments.",
+          "handles": "@roboticsmena",
+          "images": [
+            "/media/brief/ssa-lunar-outpost.jpg",
+            "/media/brief/qatar-robotaxi-phase2.jpg",
+            "/media/brief/spark-keeta-sharjah.jpg",
+            "/media/brief/pudu-khidmah-mou.jpg"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Lunar Outpost press release (GlobeNewswire, via The Manila Times)",
+          "url": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-brief",
+      "platform": "x",
+      "format": "thread",
+      "pillar": "signals",
+      "slot": "2026-11-30T09:00+04:00",
+      "thread": [
+        "This week's 5 verified MENA robotics signals: four agreements to test, and one trial that moves up a phase 🧵",
+        "1/ 🇶🇦 Qatar's Ministry of Transport and Karwa start phase two of the robotaxi trial: two Level 4 cars for 12 months on mapped Doha routes, after phase one logged nearly 1m autonomous km. Source: The Peninsula",
+        "2/ 🇦🇪 Geely's CaoCao signed an MoU with the Ras Al Khaimah Transport Authority to pilot robotaxis and logistics vehicles in designated zones, with K2's operator LUMO. Source: Gasgoo",
+        "3/ 🇦🇪 Keeta Drone and Sharjah's SPARK research park will explore proof-of-concept delivery trials and aerial delivery corridors. No trial date yet. Source: SPARK",
+        "4/ 🇦🇪 Khidmah, Aldar's facilities-management arm, signed an MoU with Pudu Robotics to explore more robot deployments across its sites. Source: Pudu Robotics",
+        "5/ 🇸🇦 The Saudi Space Agency picked Lunar Outpost to co-develop a lunar rover prototype, with Saudi engineers on the team and some work in the Kingdom. Source: Lunar Outpost\n\nThe full brief: https://roboticsmena.com/?utm_source=x&utm_medium=social&utm_campaign=2026-w49#brief"
+      ],
+      "cards": [
+        {
+          "template": "cover",
+          "size": "landscape",
+          "kicker": "Weekly brief · 30 Nov",
+          "title": "Signed, **not yet running**",
+          "images": [
+            "/media/brief/qatar-robotaxi-phase2.jpg",
+            "/media/brief/caocao-rakta-mou.jpg",
+            "/media/brief/spark-keeta-sharjah.jpg",
+            "/media/brief/ssa-lunar-outpost.jpg"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        },
+        {
+          "name": "Gasgoo",
+          "url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704"
+        },
+        {
+          "name": "SPARK press release (Zawya)",
+          "url": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024"
+        },
+        {
+          "name": "Pudu Robotics press release (PR Newswire)",
+          "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html"
+        },
+        {
+          "name": "Lunar Outpost press release (GlobeNewswire, via The Manila Times)",
+          "url": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-north-africa",
+      "platform": "x",
+      "format": "post",
+      "pillar": "data",
+      "slot": "2026-11-30T17:00+04:00",
+      "text": "SINAA Expo, an industrial fair with automation and robotics among its sectors, opens in Algiers tomorrow (1 to 3 Dec).\n\nNorth Africa in our database: 🇪🇬 6 · 🇲🇦 2 · 🇩🇿 1 · 🇹🇳 1 verified deployments, and 19 companies.\n\nMissing one? https://roboticsmena.com/map?utm_source=x&utm_medium=social&utm_campaign=2026-w49",
+      "cards": [
+        {
+          "template": "bars",
+          "size": "landscape",
+          "kicker": "North Africa · 10 deployments",
+          "title": "Where robots work in **North Africa**",
+          "rows": [
+            {
+              "label": "Egypt",
+              "value": 6
+            },
+            {
+              "label": "Morocco",
+              "value": 2
+            },
+            {
+              "label": "Algeria",
+              "value": 1
+            },
+            {
+              "label": "Tunisia",
+              "value": 1
+            }
+          ],
+          "foot": "Source: roboticsmena.com, 29 Nov 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Robotics MENA database",
+          "url": "https://roboticsmena.com/database?tab=deployments"
+        },
+        {
+          "name": "SINAA Expo",
+          "url": "https://sinaadz.com/"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-doha-robotaxis",
+      "brief": "qatar-robotaxi-phase-two",
+      "platform": "x",
+      "format": "post",
+      "pillar": "deployment",
+      "slot": "2026-12-01T09:00+04:00",
+      "text": "🇶🇦 Deployment of the week: Doha's robotaxis, on our map since September 2026, start phase two: two Level 4 cars for 12 months from Old Doha Port to West Bay, after nearly 1m autonomous km. When does the supervisor leave? https://roboticsmena.com/database?tab=deployments&id=d24&utm_source=x&utm_medium=social&utm_campaign=2026-w49",
+      "cards": [
+        {
+          "template": "signal",
+          "size": "landscape",
+          "kicker": "Deployment of the week · Qatar",
+          "title": "Doha's robotaxis move to **phase two**",
+          "body": "Phase one: nearly 1 million autonomous km. A supervisor still rides in the front passenger seat.",
+          "foot": "Source: The Peninsula, 22 Nov 2026",
+          "image": "/media/brief/qatar-robotaxi-phase2.jpg",
+          "caption": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-pudu-khidmah",
+      "brief": "pudu-khidmah-fm-robots",
+      "platform": "x",
+      "format": "post",
+      "pillar": "signals",
+      "slot": "2026-12-01T17:00+04:00",
+      "text": "🇦🇪 Khidmah, Aldar's facilities-management arm, signed an MoU with Pudu Robotics to explore more robot deployments across its residential, retail, hospitality and community sites.\n\nNo robot numbers yet. Cleaning robots are moving into FM contracts. Source: Pudu Robotics",
+      "cards": [
+        {
+          "template": "signal",
+          "size": "landscape",
+          "kicker": "From the brief · UAE · Facilities",
+          "title": "Khidmah and Pudu agree to bring in **more robots**",
+          "body": "Building on existing work, across Khidmah's homes, retail, hospitality and community sites.",
+          "foot": "Source: Pudu Robotics, 27 Nov 2026",
+          "image": "/media/brief/pudu-khidmah-mou.jpg"
+        }
+      ],
+      "tags": [
+        "tag if confirmed: Pudu Robotics, Khidmah, Aldar"
+      ],
+      "sources": [
+        {
+          "name": "Pudu Robotics press release (PR Newswire)",
+          "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-kinds",
+      "platform": "x",
+      "format": "post",
+      "pillar": "data",
+      "slot": "2026-12-02T09:00+04:00",
+      "text": "Our 72 verified MENA robot deployments, by kind:\n\n37 new deployments: robots starting work\n19 rollouts: operations growing\n16 new entrants: a showroom, a factory, a distributor or an MoU\n\nThe newest entrants: CaoCao in Ras Al Khaimah and Keeta in Sharjah. https://roboticsmena.com/database?tab=deployments&utm_source=x&utm_medium=social&utm_campaign=2026-w49",
+      "cards": [
+        {
+          "template": "bars",
+          "size": "landscape",
+          "kicker": "72 verified deployments",
+          "title": "Robots at work vs **new entrants**",
+          "rows": [
+            {
+              "label": "New deployments",
+              "value": 37
+            },
+            {
+              "label": "Rollouts",
+              "value": 19
+            },
+            {
+              "label": "New entrants",
+              "value": 16
+            }
+          ],
+          "foot": "Source: roboticsmena.com, 29 Nov 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Robotics MENA database",
+          "url": "https://roboticsmena.com/database?tab=deployments"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-keeta-sharjah",
+      "brief": "spark-keeta-drone-sharjah",
+      "platform": "x",
+      "format": "post",
+      "pillar": "signals",
+      "slot": "2026-12-02T17:00+04:00",
+      "text": "🇦🇪 Keeta Drone looks beyond Dubai: an MoU with Sharjah's SPARK research park covers proof-of-concept delivery trials, aerial delivery corridors and the feasibility of commercial service.\n\nNo trial date yet. https://roboticsmena.com/database?tab=deployments&id=d71&utm_source=x&utm_medium=social&utm_campaign=2026-w49",
+      "cards": [
+        {
+          "template": "signal",
+          "size": "landscape",
+          "kicker": "From the brief · UAE · Delivery",
+          "title": "Keeta Drone heads to **Sharjah**",
+          "body": "Proof-of-concept trials and aerial corridors with the SPARK research park.",
+          "foot": "Source: SPARK via Zawya, 24 Nov 2026",
+          "image": "/media/brief/spark-keeta-sharjah.jpg"
+        }
+      ],
+      "tags": [
+        "tag if confirmed: Keeta Drone, SPARK"
+      ],
+      "sources": [
+        {
+          "name": "SPARK press release (Zawya)",
+          "url": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-moon-rover",
+      "brief": "ssa-lunar-outpost-rover",
+      "platform": "x",
+      "format": "post",
+      "pillar": "explainer",
+      "slot": "2026-12-03T09:00+04:00",
+      "text": "🇸🇦 What does \"co-develop a lunar rover prototype\" mean? The Saudi Space Agency and Lunar Outpost will work on design and systems integration, with SSA engineers on the team through testing and some work in the Kingdom.\n\nThe goal: rover skills at home. https://roboticsmena.com/policy?c=SA&utm_source=x&utm_medium=social&utm_campaign=2026-w49",
+      "cards": [
+        {
+          "template": "signal",
+          "size": "landscape",
+          "kicker": "Explainer · Saudi Arabia · Space",
+          "title": "A **lunar rover** prototype, co-developed",
+          "body": "Saudi engineers work alongside Lunar Outpost from design to testing.",
+          "foot": "Source: Lunar Outpost, 24 Nov 2026",
+          "image": "/media/brief/ssa-lunar-outpost.jpg"
+        }
+      ],
+      "tags": [
+        "tag if confirmed: Saudi Space Agency, Lunar Outpost"
+      ],
+      "sources": [
+        {
+          "name": "Lunar Outpost press release (GlobeNewswire, via The Manila Times)",
+          "url": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-caocao-rak",
+      "brief": "caocao-rakta-robotaxi-mou",
+      "platform": "x",
+      "format": "post",
+      "pillar": "signals",
+      "slot": "2026-12-04T11:00+04:00",
+      "text": "🇦🇪 Ras Al Khaimah adds a robotaxi supplier: Geely's CaoCao will provide autonomous vehicles, maintenance and local training for pilots in zones RAKTA designates.\n\nRAK already tests robotaxis on Al Marjan Island and in Al Dhait South. https://roboticsmena.com/database?tab=deployments&id=d72&utm_source=x&utm_medium=social&utm_campaign=2026-w49",
+      "cards": [
+        {
+          "template": "signal",
+          "size": "landscape",
+          "kicker": "From the brief · UAE · Mobility",
+          "title": "CaoCao to pilot robotaxis in **Ras Al Khaimah**",
+          "body": "An MoU with RAKTA, with K2's operator LUMO. No fleet size or start date yet.",
+          "foot": "Source: Gasgoo, 25 Nov 2026",
+          "image": "/media/brief/caocao-rakta-mou.jpg"
+        }
+      ],
+      "tags": [
+        "tag if confirmed: CaoCao, RAKTA"
+      ],
+      "sources": [
+        {
+          "name": "Gasgoo",
+          "url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704"
+        },
+        {
+          "name": "The Filipino Times (RAKTA, 1 Nov 2026)",
+          "url": "https://filipinotimes.net/latest-news/2026/11/01/ras-al-khaimah-expands-self-driving-taxi-trials-launches-autonomous-vehicle-testing-facility/"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-x-sectors",
+      "platform": "x",
+      "format": "post",
+      "pillar": "data",
+      "slot": "2026-12-05T12:00+04:00",
+      "text": "Healthcare is still the No. 1 sector in our database: 18 of 72 verified MENA robot deployments.\n\nThen logistics 13, construction 10, mobility 9, retail 5.\n\nLogistics is moving fastest: 5 of its 13 records are dated November. https://roboticsmena.com/database?tab=deployments&utm_source=x&utm_medium=social&utm_campaign=2026-w49",
+      "cards": [
+        {
+          "template": "bars",
+          "size": "landscape",
+          "kicker": "72 verified deployments",
+          "title": "Where the robots work, **by sector**",
+          "rows": [
+            {
+              "label": "Healthcare",
+              "value": 18
+            },
+            {
+              "label": "Logistics",
+              "value": 13
+            },
+            {
+              "label": "Construction",
+              "value": 10
+            },
+            {
+              "label": "Mobility",
+              "value": 9
+            },
+            {
+              "label": "Retail",
+              "value": 5
+            }
+          ],
+          "foot": "Source: roboticsmena.com, 29 Nov 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Robotics MENA database",
+          "url": "https://roboticsmena.com/database?tab=deployments"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-rd-roundup",
+      "platform": "reddit",
+      "format": "text",
+      "pillar": "signals",
+      "slot": "2026-11-30T18:00+04:00",
+      "subreddit": "RoboticsMENA",
+      "title": "MENA robotics this week (22 to 27 Nov): Doha's robotaxis start phase two, CaoCao signs up for Ras Al Khaimah, and 3 more",
+      "text": "This week's roundup. I run roboticsmena.com, the database these come from, and every item has a source you can check. Four of the five are agreements to test rather than robots at work, which is worth keeping in mind.\n\nQatar: the Ministry of Transport and Mowasalat (Karwa) started phase two of the robotaxi trial. Two Level 4 electric cars will run for 12 months on mapped routes from Old Doha Port and Souq Waqif to West Bay. Phase one logged nearly 1 million km in autonomous mode against a 500,000 km goal. A supervisor still sits in the front passenger seat.\nSource: The Peninsula, https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs\n\nUAE: Geely's CaoCao signed an MoU with the Ras Al Khaimah Transport Authority to pilot autonomous passenger and logistics vehicles in zones the authority designates, working with K2's mobility operator LUMO. No fleet size or start date.\nSource: Gasgoo, https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704\n\nUAE: Keeta Drone (Meituan) and Sharjah's SPARK research park signed an MoU to explore proof-of-concept delivery trials, aerial delivery corridors and a path to commercial service. No trial date yet.\nSource: SPARK press release on Zawya, https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024\n\nUAE: Khidmah, the facilities-management arm of Aldar Estates, signed an MoU with Pudu Robotics to explore more robot deployments across its residential, retail, hospitality and community sites. No robot numbers given.\nSource: Pudu Robotics press release, https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html\n\nSaudi Arabia: the Saudi Space Agency picked Lunar Outpost to co-develop an engineering prototype for lunar rover technology, with Saudi engineers on the team and some of the work done in the Kingdom.\nSource: Lunar Outpost press release, https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255\n\nGITEX Global is next week in Dubai (7 Dec at DWTC, 8 to 11 Dec at Expo City Dubai). We'll open a megathread on Sunday.\n\nWhat did we miss in your country this week?",
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        },
+        {
+          "name": "Gasgoo",
+          "url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704"
+        },
+        {
+          "name": "SPARK press release (Zawya)",
+          "url": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024"
+        },
+        {
+          "name": "Pudu Robotics press release (PR Newswire)",
+          "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html"
+        },
+        {
+          "name": "Lunar Outpost press release (GlobeNewswire, via The Manila Times)",
+          "url": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-rd-kinds",
+      "platform": "reddit",
+      "format": "text",
+      "pillar": "data",
+      "slot": "2026-12-02T18:00+04:00",
+      "subreddit": "RoboticsMENA",
+      "title": "How many of the region's robot \"deployments\" are robots actually at work? Our 72 records, split by kind",
+      "text": "Every robot story in the region gets called a deployment, so we split the 72 records in our database (roboticsmena.com, which I run) into three kinds. Counts as of 29 Nov.\n\n37 new deployments: robots starting work at a site. Surgical robots in hospitals, drone deliveries, cleaning robots at the airport, 3D printers on building sites.\n\n19 rollouts: an existing operation growing. More robotaxis, more routes, more hospitals.\n\n16 new entrants: a company arriving in the market through a showroom, a factory, a distributor or an MoU. Last week added two: CaoCao's robotaxi MoU in Ras Al Khaimah and Keeta Drone's delivery MoU in Sharjah.\n\nSo just over half are robots doing a job today. The rest are growth or intent.\n\nTwo questions for you:\n1. Is that split useful, or would you rather see MoUs left out until something runs?\n2. Which of the 16 entrants do you think turns into real work first?\n\nThe records, with a source for each: https://roboticsmena.com/database?tab=deployments",
+      "sources": [
+        {
+          "name": "Robotics MENA database",
+          "url": "https://roboticsmena.com/database?tab=deployments"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "status": "draft",
+      "id": "w49-rd-doha-question",
+      "brief": "qatar-robotaxi-phase-two",
+      "platform": "reddit",
+      "format": "text",
+      "pillar": "community",
+      "slot": "2026-12-05T16:00+04:00",
+      "subreddit": "RoboticsMENA",
+      "title": "Qatar's robotaxi trial keeps a supervisor in the front passenger seat, not the driver's seat. Would you ride?",
+      "text": "Qatar's Ministry of Transport and Mowasalat (Karwa) started phase two of their robotaxi trial last week: two Level 4 electric cars for 12 months on mapped Doha routes, from Old Doha Port and Souq Waqif to West Bay.\n\nThe detail I found interesting: remote operators watch from a control centre, and a supervisor rides in the front passenger seat rather than behind the wheel, to step in if needed. Phase one logged nearly 1 million autonomous km against a 500,000 km goal.\n\nSource: The Peninsula, https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs\n\nIf you're in Doha: have you tried one, and did the empty driver's seat change how you felt about it? If not: would a supervisor in the passenger seat be enough for you, or do you want someone behind the wheel?",
+      "sources": [
+        {
+          "name": "The Peninsula (Qatar Ministry of Transport announcement)",
+          "url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs"
+        }
+      ]
+    },
+    {
+      "id": "lc-li-gitex-preview",
+      "platform": "linkedin",
+      "format": "image",
+      "pillar": "community",
+      "lang": "en",
+      "status": "draft",
+      "slot": "2026-12-03T08:30+04:00",
+      "text": "GITEX Global starts on Monday: 7 Dec at Dubai World Trade Centre, then 8 to 11 Dec at Expo City Dubai.\n\nWe'll cover the robots: what's being deployed in the region, by whom, and where. Not the keynote headlines.\n\n▸ A live thread on X every day\n▸ Stories from the floor on Instagram\n▸ A recap here on Monday 14 Dec\n\nShowing robotics or automation at GITEX? Tell us your hall and stand in the comments.\n\n#GITEX #GITEXGlobal #Robotics #Dubai",
+      "first_comment": "Our events calendar: https://roboticsmena.com/events?utm_source=linkedin&utm_medium=social&utm_campaign=launch-2026",
+      "cards": [
+        {
+          "template": "signal",
+          "size": "portrait",
+          "kicker": "Event · UAE · 7 to 11 Dec 2026",
+          "title": "GITEX Global: we're covering **the robots**",
+          "body": "7 Dec at DWTC, 8 to 11 Dec at Expo City Dubai. Daily live coverage on X and Instagram.",
+          "foot": "Source: gitex.com"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GITEX Global",
+          "url": "https://www.gitex.com/"
+        }
+      ],
+      "campaign": "launch-2026"
+    },
+    {
+      "id": "lc-x-gitex-preview",
+      "platform": "x",
+      "format": "post",
+      "pillar": "community",
+      "lang": "en",
+      "status": "draft",
+      "slot": "2026-12-03T17:00+04:00",
+      "text": "🇦🇪 GITEX Global runs 7 to 11 Dec: day one at DWTC, then Expo City Dubai. We'll run one live thread a day on the robots: who's deploying what in the region.\n\nExhibiting robotics or automation? Reply with your hall and stand.",
+      "sources": [
+        {
+          "name": "GITEX Global",
+          "url": "https://www.gitex.com/"
+        }
+      ],
+      "campaign": "launch-2026"
+    },
+    {
+      "id": "lc-ig-uae-numbers",
+      "platform": "instagram",
+      "format": "carousel",
+      "pillar": "data",
+      "lang": "en",
+      "status": "draft",
+      "slot": "2026-12-05T12:00+04:00",
+      "text": "UAE robotics before GITEX, in four numbers. 📊\n\nWhat we'll be checking against on the show floor next week.\n\nFollow for daily GITEX coverage from Monday.\n\n#GITEX #dubai #uae #robotics #abudhabi #automation",
+      "cards": [
+        {
+          "template": "cover",
+          "size": "portrait",
+          "kicker": "Before GITEX",
+          "title": "UAE robotics in **4 numbers**",
+          "image": "/media/policy/ae-feat.jpg"
+        },
+        {
+          "template": "stat",
+          "size": "portrait",
+          "kicker": "Companies",
+          "value": "85",
+          "label": "robotics companies based in or listed under the UAE in our database",
+          "foot": "Source: roboticsmena.com, 29 Nov 2026",
+          "image": "/media/companies/ys-lootah-robotics.jpg",
+          "caption": true
+        },
+        {
+          "template": "stat",
+          "size": "portrait",
+          "kicker": "Deployments",
+          "value": "32",
+          "label": "verified robot deployments in the UAE, the most in the region",
+          "foot": "Source: roboticsmena.com, 29 Nov 2026",
+          "image": "/media/spotlight/gecko-inspectors-thickness-map.jpg",
+          "caption": true
+        },
+        {
+          "template": "stat",
+          "size": "portrait",
+          "kicker": "On Dubai roads",
+          "value": "160+",
+          "label": "self-driving vehicles registered in Dubai",
+          "foot": "Source: RTA via Emirates 24|7, 29 Oct 2026"
+        },
+        {
+          "template": "stat",
+          "size": "portrait",
+          "kicker": "The target",
+          "value": "200,000",
+          "label": "robots across services, logistics and industry by 2032",
+          "foot": "Source: roboticsmena.com/policy",
+          "image": "/media/policy/ae-feat.jpg",
+          "caption": true
+        },
+        {
+          "template": "cta",
+          "size": "portrait",
+          "title": "Daily GITEX coverage from Monday",
+          "handles": "@roboticsmena"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Robotics MENA database",
+          "url": "https://roboticsmena.com/database"
+        },
+        {
+          "name": "Emirates 24|7",
+          "url": "https://www.emirates247.com/uae/dubai-has-160-self-driving-vehicles-on-its-roads-and-is-targeting-4000-by-2030/7226"
+        },
+        {
+          "name": "UAE national robotics target (roboticsmena.com/policy)",
+          "url": "https://roboticsmena.com/policy?c=AE"
+        }
+      ],
+      "campaign": "launch-2026"
+    },
+    {
+      "id": "lc-x-gitex-eve",
+      "platform": "x",
+      "format": "post",
+      "pillar": "community",
+      "lang": "en",
+      "status": "draft",
+      "slot": "2026-12-06T18:00+04:00",
+      "text": "GITEX Global starts tomorrow. Our live thread goes up at 10:00 Gulf time each day: robots doing real work, who makes them, and where in MENA they're deployed.\n\nTurn on notifications for @roboticsmena if you're not going.",
+      "sources": [
+        {
+          "name": "GITEX Global",
+          "url": "https://www.gitex.com/"
+        }
+      ],
+      "campaign": "launch-2026"
+    },
+    {
+      "id": "lc-rd-gitex-megathread",
+      "platform": "reddit",
+      "format": "text",
+      "pillar": "community",
+      "lang": "en",
+      "status": "draft",
+      "slot": "2026-12-06T18:00+04:00",
+      "subreddit": "RoboticsMENA",
+      "title": "GITEX Global 2026 (7 to 11 Dec, Dubai): megathread for robots, stands and questions",
+      "text": "GITEX Global runs 7 to 11 Dec: the first day at Dubai World Trade Centre, then 8 to 11 Dec at the Dubai Exhibition Centre in Expo City Dubai.\n\nUse this thread for:\n\n1. Robots and automation worth seeing (hall and stand if you know them).\n2. Photos and short clips from the floor. Please don't post people's faces without asking them.\n3. Questions for exhibitors that we can ask in person.\n\nI'll add what we see each day in the comments. Pinned until the show ends.",
+      "sources": [
+        {
+          "name": "GITEX Global",
+          "url": "https://www.gitex.com/"
+        }
+      ],
+      "campaign": "launch-2026"
+    }
+  ]
+}
