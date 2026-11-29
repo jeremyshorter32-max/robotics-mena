@@ -38,6 +38,16 @@ The highest-risk newspaper photos were replaced with company images on 13 Nov 20
 | ssmc-robotic-surgery.jpg | Sheikh Shakhbout Medical City (hospital press image, 800×500 crop) | https://ssmc.ae/assets/uploads/2026/09/FavIcon.jpg (SSMC newsroom, 1,200 robotic procedures release) |
 | megarobo-lab-automation.jpg | MegaRobo (company product image, 800×500 crop) | https://imgs-data-brwq.bcdn8.com/meijia1210/uploads/20250621/0ca59b13716e7243cd523d28182a9577.jpg (megarobo.tech) |
 
+## Brief published 30 Nov 2026 (archived as week 48; signals 22 – 27 Nov)
+
+| File | Credit | Source |
+|---|---|---|
+| qatar-robotaxi-phase2.jpg | Pony.ai (company press image: Pony.ai–Karwa robotaxi in Doha, 800×500 crop of /media/companies/pony-ai.jpg) | See media/companies/SOURCES.md |
+| caocao-rakta-mou.jpg | CaoCao Inc. (company image of the RAKTA MoU signing, 800×500 crop) | https://gascloud.gasgoo.com/production/2026/11/a06ec902-59d5-4066-97ac-7511bdd1fb58-1795872954.png (credited "Image source: CaoCao Inc." on Gasgoo) |
+| spark-keeta-sharjah.jpg | SPARK (press release image of the signing at Sharjah Next, 800×500 crop) | https://media.zawya.com/prod/images/gm_preview/911d6c00ba11-kkrl.jpeg (SPARK release on Zawya, "Image Courtesy: SPARK") |
+| pudu-khidmah-mou.jpg | Pudu Robotics (press release image of the MoU signing, 800×500 crop) | https://mmx.prnewswire.com/media/MS2043806/20261127045826EST_image_1.jpg?id=OA3103276&p=original (Pudu release on PR Newswire) |
+| ssa-lunar-outpost.jpg | Lunar Outpost (press release image, 800×500 crop) | https://www.manilatimes.net/manilatimes/uploads/images/2026/11/24/1323361.png (Lunar Outpost GlobeNewswire release, reprinted by The Manila Times) |
+
 ## Spotlight analysis images (`media/spotlight/`)
 
 | File | Credit | Source |

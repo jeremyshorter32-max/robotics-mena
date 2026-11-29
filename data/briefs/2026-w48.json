@@ -1,0 +1,76 @@
+{
+  "week": "2026-w48",
+  "label": "Week 48 · 23 – 29 Nov 2026",
+  "covers": [
+    "2026-11-23",
+    "2026-11-29"
+  ],
+  "published": "2026-11-30",
+  "items": [
+    {
+      "id": "qatar-robotaxi-phase-two",
+      "country": "QA",
+      "date": "2026-11-22",
+      "title": "Qatar starts the second phase of its electric robotaxi trial in Doha",
+      "title_ar": "قطر تبدأ المرحلة الثانية من تجربة سيارات الأجرة الكهربائية ذاتية القيادة في الدوحة",
+      "takeaway": "The Ministry of Transport and Mowasalat (Karwa) will run two Level 4 robotaxis for 12 months on mapped routes from Old Doha Port and Souq Waqif to West Bay, after phase one logged almost 1 million autonomous km against a 500,000 km goal. A supervisor still sits in the front passenger seat, so Doha is moving step by step towards driverless service rather than switching it on at once.",
+      "takeaway_ar": "ستشغّل وزارة المواصلات و«مواصلات» (كروة) سيارتي أجرة ذاتيتي القيادة من المستوى الرابع لمدة 12 شهراً على مسارات معتمدة تمتد من ميناء الدوحة القديم وسوق واقف إلى الخليج الغربي، بعدما قطعت المرحلة الأولى نحو مليون كيلومتر في وضع القيادة الذاتية مقابل هدف قدره 500 ألف كيلومتر. ولا يزال مشرف يجلس في مقعد الراكب الأمامي، ما يعني أن الدوحة تتقدم نحو الخدمة بلا سائق خطوة بخطوة لا دفعة واحدة.",
+      "source": "The Peninsula (Qatar Ministry of Transport announcement)",
+      "source_url": "https://thepeninsulaqatar.com/article/22/11/2026/qatar-begins-phase-two-of-electric-robotaxi-test-runs",
+      "image": "/media/brief/qatar-robotaxi-phase2.jpg",
+      "image_credit": "Pony.ai"
+    },
+    {
+      "id": "caocao-rakta-robotaxi-mou",
+      "country": "AE",
+      "date": "2026-11-25",
+      "title": "Geely's CaoCao signs up to pilot robotaxis in Ras Al Khaimah",
+      "title_ar": "«كاوكاو» التابعة لجيلي توقّع لتجربة سيارات الأجرة ذاتية القيادة في رأس الخيمة",
+      "takeaway": "Under an MoU with the Ras Al Khaimah Transport Authority, CaoCao will supply autonomous passenger and logistics vehicles, maintenance and local staff training for trials in zones the authority designates, with K2's operator LUMO. No fleet size or start date was given, but Ras Al Khaimah, which already runs robotaxi trials on Al Marjan Island and in Al Dhait South, is adding another supplier to its test programme.",
+      "takeaway_ar": "بموجب مذكرة تفاهم مع هيئة المواصلات في رأس الخيمة، ستوفّر «كاوكاو» مركبات ذاتية القيادة للركاب والخدمات اللوجستية والصيانة وتدريب الكوادر المحلية لتجارب في مناطق تحددها الهيئة، بالتعاون مع «لومو» مشغّل التنقل التابع لمجموعة K2. لم يُعلَن حجم الأسطول ولا موعد البدء، لكن رأس الخيمة، التي تجري بالفعل تجارب للروبوتاكسي في جزيرة المرجان والظيت الجنوبي، تضيف مزوّداً آخر إلى برنامج اختباراتها.",
+      "source": "Gasgoo",
+      "source_url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704",
+      "image": "/media/brief/caocao-rakta-mou.jpg",
+      "image_credit": "CaoCao Inc."
+    },
+    {
+      "id": "spark-keeta-drone-sharjah",
+      "country": "AE",
+      "date": "2026-11-24",
+      "title": "Keeta Drone takes delivery drones to Sharjah in a deal with the SPARK research park",
+      "title_ar": "«كيتا درون» تتجه بطائرات التوصيل إلى الشارقة باتفاقية مع مجمع «سبارك» للبحوث",
+      "takeaway": "Signed at Sharjah Next, the agreement has Meituan's Keeta Drone and the Sharjah Research, Technology and Innovation Park explore proof-of-concept delivery trials, aerial delivery corridors and a path to commercial service. It is Keeta's first step beyond Dubai, though no trial date has been set.",
+      "takeaway_ar": "وُقّعت الاتفاقية خلال «الشارقة محطة المستقبل»، وبموجبها تستكشف «كيتا درون» التابعة لميتوان ومجمع الشارقة للبحوث والتكنولوجيا والابتكار تجارب إثبات مفهوم للتوصيل وممرات للتوصيل الجوي ومساراً نحو خدمة تجارية. وهي أول خطوة لـ«كيتا» خارج دبي، وإن لم يُحدَّد موعد للتجارب.",
+      "source": "SPARK press release (Zawya)",
+      "source_url": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024",
+      "image": "/media/brief/spark-keeta-sharjah.jpg",
+      "image_credit": "SPARK (Sharjah Research, Technology and Innovation Park)"
+    },
+    {
+      "id": "pudu-khidmah-fm-robots",
+      "country": "AE",
+      "date": "2026-11-27",
+      "title": "Aldar's Khidmah and Pudu Robotics agree to bring more robots into UAE facilities management",
+      "title_ar": "«خدمة» التابعة للدار و«بودو للروبوتات» تتفقان على توسيع استخدام الروبوتات في إدارة المرافق بالإمارات",
+      "takeaway": "Khidmah, the facilities-management arm of Aldar Estates, signed an MoU with Pudu to build on their existing work and explore more robot deployments across its residential, retail, hospitality and community sites. Cleaning and service robots are moving into the day-to-day contracts of the Gulf's big property managers.",
+      "takeaway_ar": "وقّعت «خدمة»، ذراع إدارة المرافق في «الدار العقارية»، مذكرة تفاهم مع «بودو» للبناء على تعاونهما القائم واستكشاف نشر مزيد من الروبوتات في مواقعها السكنية والتجارية والفندقية والمجتمعية. روبوتات التنظيف والخدمة تدخل العقود اليومية لكبار مديري العقارات في الخليج.",
+      "source": "Pudu Robotics press release (PR Newswire)",
+      "source_url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html",
+      "image": "/media/brief/pudu-khidmah-mou.jpg",
+      "image_credit": "Pudu Robotics"
+    },
+    {
+      "id": "ssa-lunar-outpost-rover",
+      "country": "SA",
+      "date": "2026-11-24",
+      "title": "Saudi Space Agency picks Lunar Outpost to co-develop a lunar rover prototype",
+      "title_ar": "وكالة الفضاء السعودية تختار «لونار آوتبوست» للتطوير المشترك لنموذج أولي لمركبة قمرية",
+      "takeaway": "Saudi engineers will work alongside the US rover maker through design, integration and testing of an engineering prototype, with some of the work done in the Kingdom. The aim is home-grown skills in robotic mobility and systems integration, not just buying hardware abroad.",
+      "takeaway_ar": "سيعمل مهندسون سعوديون مع الشركة الأمريكية المصنّعة للمركبات القمرية خلال تصميم نموذج هندسي أولي ودمجه واختباره، على أن يُنفَّذ جزء من العمل في المملكة. والهدف بناء خبرات وطنية في التنقل الروبوتي ودمج الأنظمة، لا مجرد شراء المعدات من الخارج.",
+      "source": "Lunar Outpost press release (GlobeNewswire)",
+      "source_url": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255",
+      "image": "/media/brief/ssa-lunar-outpost.jpg",
+      "image_credit": "Lunar Outpost"
+    }
+  ]
+}
