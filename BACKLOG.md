@@ -178,6 +178,16 @@ Plan: `social/STRATEGY.md`. Agents: `.claude/skills/social-{analyst,strategist,c
 
 ## Features
 
+- [ ] **Map UX refresh with a 3D element** (requested 29 Nov 2026). Today the map is a flat d3-geo SVG (`mena-map.js`, `vendor/d3`,
+  `vendor/countries-*.json`) with type pins, time-lapse, supplier arcs, tour, clusters and the readiness layer. Plan:
+  - **Tool:** MapLibre GL JS (open source, free, no API key) for a pitched 3D view and globe projection, plus deck.gl layers
+    for 3D columns (deployments per site or per country, extruded by count) and great-circle supplier arcs that rise off
+    the map. Base map from our own country shapes (no tile service) or OpenFreeMap tiles (free, no key). Zero running cost.
+  - **Keep:** every current feature (type pins and hover cards, time-lapse, arcs, tour, clusters, readiness layer, phone
+    bottom sheet, Arabic RTL), the country rules in CLAUDE.md (no Israeli flag or companies; no Libya or Iraq entries), and a
+    flat 2D fallback for reduced motion, low-end phones and browsers without WebGL.
+  - **Check:** speed on phones (lazy-load the 3D libraries only on /map and the home hero), the smoke test, and a side-by-side
+    review with the owner before it replaces the current map.
 - [x] **Resources page: archive of past briefs and Spotlight reports, behind a sign-up wall** (requested 15 Nov 2026; built 15 Nov:
   `/resources`, `pages/resources.html`, `rsVals` in `src/logic.js`; in the nav, footer, brief pop-up and sitemap; privacy page updated).
   A new `/resources` page listing every past weekly brief (by week, with its five signals) and every Spotlight report
