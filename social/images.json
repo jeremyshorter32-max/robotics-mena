@@ -205,6 +205,31 @@
       "credit": "DP World",
       "shows": "New quay cranes arriving at DP World’s South Container Terminal, Jeddah, March 2026",
       "source": "https://www.dpworld.com/en/news/dp-world-adds-three-quay-cranes-at-jeddah-to-support-red-sea-trade"
+    },
+    "/media/brief/caocao-rakta-mou.jpg": {
+      "credit": "CaoCao Inc.",
+      "shows": "Signing of the CaoCao and RAKTA robotaxi MoU, Ras Al Khaimah",
+      "source": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704 (credited \"Image source: CaoCao Inc.\"; provenance in media/brief/SOURCES.md)"
+    },
+    "/media/brief/pudu-khidmah-mou.jpg": {
+      "credit": "Pudu Robotics",
+      "shows": "Signing of the Pudu Robotics and Khidmah MoU, Shenzhen",
+      "source": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html"
+    },
+    "/media/brief/spark-keeta-sharjah.jpg": {
+      "credit": "SPARK",
+      "shows": "SPARK and Keeta Drone agreement signing at Sharjah Next",
+      "source": "https://www.zawya.com/en/press-release/companies-news/spark-partners-with-keeta-drone-to-pioneer-autonomous-aerial-delivery-technologies-in-sharjah-2489024 (\"Image Courtesy: SPARK\")"
+    },
+    "/media/brief/ssa-lunar-outpost.jpg": {
+      "credit": "Lunar Outpost",
+      "shows": "Lunar Outpost rover with the Saudi Space Agency and Lunar Outpost logos (press release image)",
+      "source": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/saudi-space-agency-selects-lunar-outpost-to-support-lunar-rover-technology-development/2477255 (GlobeNewswire release image)"
+    },
+    "/media/brief/qatar-robotaxi-phase2.jpg": {
+      "credit": "Pony.ai",
+      "shows": "Pony.ai and Karwa robotaxi in Doha (crop of the company press image)",
+      "source": "media/companies/SOURCES.md"
     }
   }
 }
