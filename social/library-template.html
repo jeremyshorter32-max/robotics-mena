@@ -89,6 +89,12 @@ h3.section{font:600 12px var(--mono);letter-spacing:.12em;text-transform:upperca
 .credits{font-size:13px;color:var(--muted)}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;max-width:min(92vw,520px);z-index:20}
 .dlnote{font-size:13px;color:var(--muted);margin:0}
+/* Archive tab: one card per earlier week. */
+.archive{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:14px}
+.arc{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}
+.arc:hover,.arc:focus-visible{border-color:var(--brand)}
+.arc b{font-size:16px}.arc span{font:500 12px var(--mono);color:var(--muted)}.arc small{font-size:13px;color:var(--muted)}
+.backarc{margin:14px 0 0;font-size:14px;color:var(--muted)}
 /* This week's brief: the five stories and the posts that expand each one. */
 .brief{display:grid;gap:8px;padding:14px 16px;margin-top:12px;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;background:var(--surface)}
 .brief h3{margin:0;font-size:16px}
@@ -388,16 +394,27 @@ if (DATA.review) {
   }).catch(() => { clearTimeout(timer); dbState = 'none'; route(); });
 }
 
+// Archive: every week before the newest one. The tab lists them newest first; each opens the normal week view.
+function renderArchive(list) {
+  return `<div class="intro"><h2>Archive</h2><p>Earlier weeks, newest first. Each keeps its posts, copy, cards, PDFs and Reels, and the posted ticks you made.</p></div>
+    <div class="archive">${list.map(c => { const done = c.posts.filter(p => posted.has(p.id)).length; return `<a class="arc" href="#${esc(c.name)}"><b>${esc(c.title)}</b><span>${c.range[0] ? `${shortDay(c.range[0])} to ${shortDay(c.range[1])} · ` : ''}${c.posts.length} posts · ${done} ticked as posted</span>${c.theme ? `<small>${esc(c.theme)}</small>` : ''}</a>`; }).join('')}</div>`;
+}
+
 function route() {
   const eng = !!(DATA.engagement && !DATA.review);
-  const ids = (eng ? ['engagement'] : []).concat(DATA.collections.map(c => c.name), 'profile');
-  const want = location.hash.slice(1), current = ids.includes(want) ? want : eng ? 'engagement' : (DATA.collections.find(c => c.kind === 'campaign') || DATA.collections[0] || { name: 'profile' }).name;
-  const tab = (id, label, small = '') => `<a href="#${id}"${id === current ? ' aria-current="page"' : ''}>${esc(label)}${small !== '' ? `<small>${small}</small>` : ''}</a>`;
+  const live = DATA.collections.filter(c => !c.archived);
+  const archived = DATA.collections.filter(c => c.archived).sort((a, b) => b.name.localeCompare(a.name));
+  const ids = (eng ? ['engagement'] : []).concat(DATA.collections.map(c => c.name), archived.length ? ['archive'] : [], 'profile');
+  const want = location.hash.slice(1), current = ids.includes(want) ? want : eng ? 'engagement' : (live.find(c => c.kind === 'campaign') || live[0] || { name: 'profile' }).name;
+  const inArchive = current === 'archive' || archived.some(c => c.name === current);
+  const tab = (id, label, small = '', on = id === current) => `<a href="#${id}"${on ? ' aria-current="page"' : ''}>${esc(label)}${small !== '' ? `<small>${small}</small>` : ''}</a>`;
   const sheetN = eng ? DATA.engagement.issues.reduce((s, i) => s + i.comments.length, 0) : 0;
-  $('#tabs').innerHTML = (eng ? tab('engagement', 'Engagement', sheetN) : '') + DATA.collections.map(c => tab(c.name, c.title, c.posts.length)).join('') + tab('profile', 'Profile kit');
+  $('#tabs').innerHTML = (eng ? tab('engagement', 'Engagement', sheetN) : '') + live.map(c => tab(c.name, c.title, c.posts.length)).join('')
+    + (archived.length ? tab('archive', 'Archive', archived.length, inArchive) : '') + tab('profile', 'Profile kit');
   const c = DATA.collections.find(x => x.name === current);
   const active = document.activeElement && document.activeElement.id;
-  $('#view').innerHTML = (DATA.intro ? `<div class="changes">${DATA.intro}</div>` : '') + tallyHtml() + (current === 'engagement' ? renderEngagement() : c ? renderCollection(c) : renderProfile());
+  const back = c && c.archived ? `<p class="backarc"><a href="#archive">← Back to archive</a> · ${esc(c.title)} is an archived week</p>` : '';
+  $('#view').innerHTML = (DATA.intro ? `<div class="changes">${DATA.intro}</div>` : '') + tallyHtml() + (current === 'engagement' ? renderEngagement() : current === 'archive' ? renderArchive(archived) : c ? back + renderCollection(c) : renderProfile());
   if (active && document.getElementById(active)) { const el = document.getElementById(active); el.focus(); if (el.setSelectionRange) el.setSelectionRange(el.value.length, el.value.length); }
 }
 

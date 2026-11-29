@@ -2,7 +2,10 @@
 // Builds the Content Library: one page with every social post (weeks and campaigns), copy buttons, media previews and
 // downloads, plus the profile kit. Output: social/out/library/ (index.html + the media it shows; the page zips a collection on request),
 // ready to publish as a private claude.ai Artifact with the `downloads` capability (see social/README.md).
-//   node scripts/social-library.mjs [--since YYYY-wNN]   collections from that week on (default: last week onwards)
+//   node scripts/social-library.mjs [--since YYYY-wNN]   collections from that week on (default: the last 12 weeks)
+// The newest week is the live tab; every earlier week is marked archived and shown under the Archive tab. publish-files.json
+// lists only the files of live collections (archived weeks' media was published while they were live, and the Artifact keeps
+// files a publish leaves out); publish-files-full.json lists every file, for a first publish or a rebuild from scratch.
 // The Engagement tab shows the daily sheets from the last two "Social engagement · <week>" issues (label social-engage), fetched
 // with `gh api`. Use --engagement-file <json> to supply them instead (same shape as fetchEngagement returns), or --no-engagement.
 // To refresh the published library, follow social/library-refresh.md (the scheduled runs do this themselves).
@@ -18,7 +21,7 @@ const OUT = path.join(ROOT, 'social/out', REVIEW ? 'review' : 'library');
 const introArg = process.argv.indexOf('--intro');
 const INTRO = introArg > 0 ? fs.readFileSync(path.resolve(process.argv[introArg + 1]), 'utf8') : '';
 const sinceArg = process.argv.indexOf('--since');
-const since = sinceArg > 0 ? process.argv[sinceArg + 1] : weekOf(new Date(Date.now() - 7 * 864e5));
+const since = sinceArg > 0 ? process.argv[sinceArg + 1] : weekOf(new Date(Date.now() - 12 * 7 * 864e5));
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 
@@ -44,6 +47,8 @@ function engagementData() {
 }
 const engagement = engagementData();
 
+const weekNames = allQueues().filter(n => isWeek(n) && n >= since);
+const liveWeek = weekNames.sort().at(-1);
 const collections = allQueues().filter(n => !isWeek(n) || n >= since).map(name => {
   const q = readJson(queuePath(name)), folder = folderOf(q);
   const posts = [...q.posts].sort((a, b) => a.slot.localeCompare(b.slot)).map(p => {
@@ -62,7 +67,7 @@ const collections = allQueues().filter(n => !isWeek(n) || n >= since).map(name =
   const wb = isWeek(name) ? weekBrief(name) : null;
   const brief = wb && { label: wb.label, published: wb.published, items: wb.items.map(i => ({ id: i.id, title: i.title, country: i.country, url: i.source_url || '',
     posts: posts.filter(p => p.brief === i.id).map(p => p.id) })) };
-  return { name, brief, kind: isWeek(name) ? 'week' : 'campaign', title: q.title || (isWeek(name) ? `Week ${+name.slice(6)}` : name), theme: q.theme || '', notes: q.notes || '',
+  return { name, brief, kind: isWeek(name) ? 'week' : 'campaign', archived: isWeek(name) && name !== liveWeek, title: q.title || (isWeek(name) ? `Week ${+name.slice(6)}` : name), theme: q.theme || '', notes: q.notes || '',
     range: q.range || [posts[0]?.slot.slice(0, 10), posts.at(-1)?.slot.slice(0, 10)], kit: q.kit || [], posts, files };
 });
 
@@ -78,10 +83,13 @@ fs.writeFileSync(path.join(OUT, 'index.html'), page);
 
 const all = [];
 (function walk(d) { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); fs.statSync(p).isDirectory() ? walk(p) : all.push(path.relative(OUT, p)); } })(OUT);
-const media = all.filter(f => f !== 'index.html' && f !== 'files.json' && f !== 'publish-files.json');
+const media = all.filter(f => !['index.html', 'files.json', 'publish-files.json', 'publish-files-full.json'].includes(f));
 fs.writeFileSync(path.join(OUT, 'files.json'), JSON.stringify(media, null, 1));
 // The `files` map for the Artifact publish (published path -> source path, relative to the library folder as `root`).
-fs.writeFileSync(path.join(OUT, 'publish-files.json'), JSON.stringify(Object.fromEntries(media.map(f => [f, f]))));
+const archivedFiles = new Set(collections.filter(c => c.archived).flatMap(c => c.files));
+const liveMedia = media.filter(f => !archivedFiles.has(f));
+fs.writeFileSync(path.join(OUT, 'publish-files.json'), JSON.stringify(Object.fromEntries(liveMedia.map(f => [f, f]))));
+fs.writeFileSync(path.join(OUT, 'publish-files-full.json'), JSON.stringify(Object.fromEntries(media.map(f => [f, f]))));
 const mb = all.reduce((s, f) => s + fs.statSync(path.join(OUT, f)).size, 0) / 1048576;
 const sheets = engagement ? engagement.issues.reduce((s, i) => s + i.comments.length, 0) : 0;
-console.log(`social/out/${REVIEW ? 'review' : 'library'}: ${collections.length} collections, ${collections.reduce((s, c) => s + c.posts.length, 0)} posts, ${engagement ? sheets + ' engagement sheets, ' : ''}${media.length + 1} files, ${mb.toFixed(1)} MB`);
+console.log(`social/out/${REVIEW ? 'review' : 'library'}: live week ${liveWeek || 'none'}, ${collections.filter(c => c.archived).length} archived, ${liveMedia.length} files to publish (${media.length} in full); ${collections.length} collections, ${collections.reduce((s, c) => s + c.posts.length, 0)} posts, ${engagement ? sheets + ' engagement sheets, ' : ''}${media.length + 1} files, ${mb.toFixed(1)} MB`);

@@ -21,7 +21,10 @@ Any interactive session that changes social content can do it too.
    - `url`: `https://claude.ai/artifact/VLvATizyqX8AuX4t3WtmM2`
    - `file_path`: the absolute path of `social/out/library/index.html`
    - `root`: the absolute path of `social/out/library`
-   - `files`: the JSON object in `social/out/library/publish-files.json`, exactly as it is (every image, PDF and Reel the page shows)
+   - `files`: the JSON object in `social/out/library/publish-files.json`, exactly as it is. It lists the media of the live week,
+     campaigns and profile kit only: the newest week is the live tab and every earlier week sits under the Archive tab, and archived
+     weeks' media was already published while they were live (a publish keeps files it leaves out). If a publish reports missing
+     files, or the artifact is ever rebuilt from scratch, use `publish-files-full.json` instead (every file).
    - `label`: `Refresh <YYYY-MM-DD>`
    - Leave out `capabilities` (the stored `downloads` declaration carries forward) and `icon`. Never pass `force`.
 4. If the publish is refused because a newer version exists, publish once more with the same inputs (this build is the source of truth;
