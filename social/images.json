@@ -1,5 +1,5 @@
 {
-  "_note": "Images cleared for social cards. Only press images published by the company or government itself (or supplied by the owner), credited on the card. Newspaper and news-agency photos are never used (WAM, KUNA, Petra, Gulf Times, MedEdge, La Presse, Horizons and the like). 'shows' says what is actually in the picture, so a card never implies it shows something else. The renderer prints 'Photo: <credit>' and adds 'shows' when a card sets caption: true. Add an image only after checking its source page; rights holders can ask for removal at contact@roboticsmena.com.",
+  "_note": "Images cleared for social cards. Press images published by the company or government itself (or supplied by the owner), credited on the card. Since Nov 2026 (owner-approved) free-licence photos are also allowed for scene-setting only: Wikimedia Commons public domain, CC0, CC BY or CC BY-SA, NASA public domain, Unsplash or Pexels. Each is marked \"illustrative\": true (the card prints 'illustrative'), records its licence and source page, and must never stand in for, or imply, a specific company, product or deployment. Newspaper and news-agency photos are never used (WAM, KUNA, Petra, Gulf Times, MedEdge, La Presse, Horizons and the like). 'shows' says what is actually in the picture, so a card never implies it shows something else. The renderer prints 'Photo: <credit>' and adds 'shows' when a card sets caption: true. Add an image only after checking its source page; rights holders can ask for removal at contact@roboticsmena.com.",
   "images": {
     "/media/brand/hero-robot-arm.jpg": {
       "credit": "Robotics MENA",
@@ -230,6 +230,118 @@
       "credit": "Pony.ai",
       "shows": "Pony.ai and Karwa robotaxi in Doha (crop of the company press image)",
       "source": "media/companies/SOURCES.md"
+    },
+    "/media/social/doha-west-bay-day.jpg": {
+      "credit": "P. Hughes, CC BY 4.0",
+      "shows": "Doha West Bay towers across the bay by day (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Doha_-_West_Bay_Skyline_04.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "illustrative": true
+    },
+    "/media/social/doha-west-bay-night.jpg": {
+      "credit": "Thameur Belghith, CC BY-SA 4.0",
+      "shows": "Doha West Bay skyline at night from the Corniche (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Doha_West_Bay_Skyline_Qatar_Jan_2020.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "illustrative": true
+    },
+    "/media/social/doha-souq-waqif.jpg": {
+      "credit": "Diego Delso, CC BY-SA 3.0",
+      "shows": "Souq Waqif, Doha, at dusk (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_84.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "illustrative": true
+    },
+    "/media/social/rak-al-marjan-island.jpg": {
+      "credit": "Tashmetova808, CC BY-SA 4.0",
+      "shows": "Al Marjan Island, Ras Al Khaimah, from above (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sea_view,_Marjan_island,_Ras_al_Khaimah,_UAE.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "illustrative": true
+    },
+    "/media/social/sharjah-skyline.jpg": {
+      "credit": "Mueed Ahmed, CC BY-SA 4.0",
+      "shows": "Sharjah towers on Khalid Lagoon (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Sharjah_city.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "illustrative": true
+    },
+    "/media/social/riyadh-skyline-dusk.jpg": {
+      "credit": "B.alotaby, CC BY-SA 4.0",
+      "shows": "Riyadh skyline at dusk with Kingdom Centre and Al Faisaliah (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "illustrative": true
+    },
+    "/media/social/riyadh-kingdom-centre.jpg": {
+      "credit": "B.alotaby, CC BY-SA 4.0",
+      "shows": "Kingdom Centre, Riyadh, at sunset (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "illustrative": true
+    },
+    "/media/social/dubai-skyline-dusk.jpg": {
+      "credit": "Paul Morgan, CC BY 2.0",
+      "shows": "Dubai skyline in haze at dusk, Burj Khalifa in silhouette (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_at_dusk.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "illustrative": true
+    },
+    "/media/social/dubai-world-trade-centre.jpg": {
+      "credit": "Hawkeye7, CC BY-SA 4.0",
+      "shows": "Dubai World Trade Centre and Sheikh Zayed Road towers (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubai_World_Trade_Centre_and_skyline.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "illustrative": true
+    },
+    "/media/social/nasa-earthrise-apollo8.jpg": {
+      "credit": "NASA",
+      "shows": "Earthrise from lunar orbit, Apollo 8, 1968",
+      "source": "https://images.nasa.gov/details/as08-14-2383",
+      "licence": "Public domain (NASA)",
+      "illustrative": true
+    },
+    "/media/social/nasa-lunar-rover-apollo15.jpg": {
+      "credit": "NASA",
+      "shows": "Apollo 15 Lunar Roving Vehicle on the Moon, 1971",
+      "source": "https://images.nasa.gov/details/as15-88-11901",
+      "licence": "Public domain (NASA)",
+      "illustrative": true
+    },
+    "/media/social/nasa-lunar-outpost-pegasus.jpg": {
+      "credit": "NASA/Bill Stafford",
+      "shows": "Lunar Outpost's Pegasus rover prototype in NASA testing",
+      "source": "https://images.nasa.gov/details/jsc2026e417620",
+      "licence": "Public domain (NASA)"
+    },
+    "/media/social/lunar-outpost-eagle-ltv.jpg": {
+      "credit": "Lunar Outpost",
+      "shows": "Lunar Outpost's Eagle lunar terrain vehicle in a hangar",
+      "source": "https://lunaroutpost.com/ltv"
+    },
+    "/media/social/lunar-outpost-mapp-rover.jpg": {
+      "credit": "Lunar Outpost",
+      "shows": "Lunar Outpost's MAPP small rover on a studio regolith set (not the Moon)",
+      "source": "https://lunaroutpost.com/mapp"
+    },
+    "/media/social/gitex-hall-led-ceiling.jpg": {
+      "credit": "GITEX GLOBAL",
+      "shows": "A GITEX GLOBAL hall in Dubai under its LED ceiling, earlier edition",
+      "source": "https://www.gitex.com/media/gitex-global-media"
+    },
+    "/media/social/gitex-service-robots-stand.jpg": {
+      "credit": "GITEX GLOBAL",
+      "shows": "Service robots on a stand at GITEX GLOBAL, earlier edition",
+      "source": "https://www.gitex.com/media/gitex-global-media"
     }
   }
 }
