@@ -32,8 +32,8 @@
         "category": null,
         "at": "2026-11-14T00:00:00.000Z"
       },
-      "checked_at": "2026-11-28T22:49:53.086Z",
-      "consecutive_blocked": 15,
+      "checked_at": "2026-11-29T23:10:54.660Z",
+      "consecutive_blocked": 16,
       "manual_check_alerted": true
     },
     "mcafee|roboticsmena.com": {
@@ -49,10 +49,10 @@
         "category": null,
         "at": "2026-11-14T00:00:00.000Z"
       },
-      "checked_at": "2026-11-28T22:49:53.440Z",
-      "consecutive_blocked": 15,
+      "checked_at": "2026-11-29T23:10:54.961Z",
+      "consecutive_blocked": 16,
       "manual_check_alerted": true
     }
   },
-  "updated_at": "2026-11-29T14:20:29.455Z"
+  "updated_at": "2026-11-29T23:10:54.961Z"
 }
