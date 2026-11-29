@@ -1654,5 +1654,28 @@
     "source": "Gasgoo",
     "source_url": "https://autonews.gasgoo.com/articles/news/caocao-signs-agreement-with-ras-al-khaimah-transport-authority-robotaxi-pilot-tests-to-launch-in-uae-2126552538568392704",
     "added": "2026-11-28"
+  },
+  {
+    "id": "d73",
+    "title": "Khidmah and Pudu Robotics sign MoU to expand robots in UAE facilities management",
+    "title_ar": "«خدمة» و«بودو للروبوتات» توقّعان مذكرة لتوسيع استخدام الروبوتات في إدارة المرافق بالإمارات",
+    "operator": "Khidmah (Aldar Estates) / Pudu Robotics",
+    "operator_ar": "خدمة (الدار العقارية) / بودو للروبوتات",
+    "logo": "/media/logos/pudu-robotics.png",
+    "kind": "rollout",
+    "type": "service",
+    "sector": "realestate",
+    "country": "AE",
+    "site": "Khidmah-managed communities and buildings, UAE",
+    "site_ar": "مجمعات ومبانٍ تديرها «خدمة»، الإمارات",
+    "lat": 24.47,
+    "lon": 54.6,
+    "date": "2026-11-27",
+    "is_new": true,
+    "summary": "Signed at Pudu's Asia-Pacific and Middle East partner summit in Shenzhen, the MoU builds on the two companies' existing work and sets a framework to explore further Pudu robot deployments, technical cooperation and robots tailored to facilities management across Khidmah's residential, commercial, retail, hospitality, education and community sites. No robot numbers or sites were given.",
+    "summary_ar": "وُقّعت المذكرة خلال قمة شركاء «بودو» لآسيا والمحيط الهادئ والشرق الأوسط في شنتشن، وهي تبني على تعاون قائم بين الشركتين وتضع إطاراً لاستكشاف نشر مزيد من روبوتات «بودو» والتعاون التقني وتطوير روبوتات مصممة لإدارة المرافق في مواقع «خدمة» السكنية والتجارية والفندقية والتعليمية والمجتمعية. ولم يُعلَن عدد الروبوتات ولا المواقع.",
+    "source": "Pudu Robotics press release (PR Newswire)",
+    "source_url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html",
+    "added": "2026-11-29"
   }
 ]
