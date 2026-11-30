@@ -31,7 +31,7 @@
           "template": "cover",
           "size": "portrait",
           "kicker": "Weekly brief · 30 Nov",
-          "title": "Signed, **not yet running**",
+          "title": "**Five steps forward** this week",
           "body": "Five verified signals from 22 to 27 November.",
           "foot": "Swipe →",
           "image": "/media/social/doha-west-bay-night.jpg",
@@ -604,7 +604,7 @@
       "format": "carousel",
       "pillar": "signals",
       "slot": "2026-11-30T19:30+04:00",
-      "text": "Signed, not yet running: this week's 5 MENA robotics signals. 🤖\n\nQatar's robotaxis start phase two after nearly 1 million autonomous km. The other four are agreements to test: robotaxis in Ras Al Khaimah, delivery drones in Sharjah, more Pudu robots in Aldar's buildings and a Saudi lunar rover prototype.\n\nSwipe for the detail. Sources on every slide; the full brief is on our site, link in bio.\n\n#robotics #qatar #uae #saudiarabia #robotaxi #drones #doha #rasalkhaimah",
+      "text": "Five steps forward in MENA robotics this week. 🤖\n\nQatar's robotaxis start phase two after nearly 1 million autonomous km. The other four are agreements to test: robotaxis in Ras Al Khaimah, delivery drones in Sharjah, more Pudu robots in Aldar's buildings and a Saudi lunar rover prototype.\n\nSwipe for the detail. Sources on every slide; the full brief is on our site, link in bio.\n\n#robotics #qatar #uae #saudiarabia #robotaxi #drones #doha #rasalkhaimah",
       "tags": [
         "Collab or tag only once confirmed in social/handles.json: Karwa, CaoCao, Keeta Drone, SPARK, Pudu Robotics, Saudi Space Agency, Lunar Outpost"
       ],
@@ -613,7 +613,7 @@
           "template": "cover",
           "size": "portrait",
           "kicker": "Weekly brief · 30 Nov",
-          "title": "Signed, **not yet running**",
+          "title": "**Five steps forward** this week",
           "body": "Five verified signals from 22 to 27 November.",
           "foot": "Swipe →",
           "image": "/media/social/doha-west-bay-night.jpg",
@@ -1380,7 +1380,7 @@
           "template": "cover",
           "size": "landscape",
           "kicker": "Weekly brief · 30 Nov",
-          "title": "Signed, **not yet running**",
+          "title": "**Five steps forward** this week",
           "images": [
             "/media/brief/qatar-robotaxi-phase2.jpg",
             "/media/brief/caocao-rakta-mou.jpg",
