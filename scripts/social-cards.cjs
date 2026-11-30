@@ -6,7 +6,7 @@
 // Card spec (in the queue): { template: cover|signal|stat|bars|list|cta, size: portrait|square|story|landscape,
 //   theme?: light|dark, kicker?, title, body?, foot?, value?, label?, rows?: [{label, value, note?}], items?: [..],
 //   image?: a path listed in social/images.json (credit printed automatically), caption?: true (also say what it shows),
-//   focus?: CSS background-position, fit?: 'contain' (product cut-outs on white, shown whole), images?: [paths] (cta/cover mosaic),
+//   full?: true (any template full-bleed over its photo, like a cover; add cover: 'photo' for full colour), focus?: CSS background-position, fit?: 'contain' (product cut-outs on white, shown whole), images?: [paths] (cta/cover mosaic),
 //   lang?: en|ar, page?: '2/6' }
 // Layouts: photo band over text (portrait, square, story), split text and photo (landscape), indigo-toned full-bleed
 // cover, and a photo mosaic for closing slides. Cards without an image keep the typographic layouts.
@@ -29,7 +29,8 @@ const FONTS = `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?fa
 const IMAGES = JSON.parse(fs.readFileSync(path.join(ROOT, 'social/images.json'), 'utf8')).images;
 const MOSAIC = ['/media/spotlight/gecko-inspectors-thickness-map.jpg', '/media/brief/lootah-humanoid-studio.jpg', '/media/companies/pony-ai.jpg', '/media/brief/egypt-da-vinci-sofmedica.jpg'];
 const url = p => 'file://' + path.join(ROOT, p);
-const creditOf = (c, p = c.image) => c.image_credit || (IMAGES[p] ? 'Photo: ' + IMAGES[p].credit + (c.caption ? ' · ' + IMAGES[p].shows : '') : '');
+// Free-licence scene-setting photos carry "illustrative": true in images.json, and their credit says so on the card.
+const creditOf = (c, p = c.image) => c.image_credit || (IMAGES[p] ? 'Photo: ' + IMAGES[p].credit + (IMAGES[p].illustrative ? ' · illustrative' : '') + (c.caption ? ' · ' + IMAGES[p].shows : '') : '');
 
 // Accent experiment (optional, per card): `accent` is one of the site's map colours and `ground` swaps the dark indigo ground.
 // Indigo stays the frame (logo, footer link); the accent takes the kicker chip, the rule under a photo, big numbers, the leading bar and
@@ -56,10 +57,10 @@ function cardHtml(c) {
   const T = c.template;
   const mosaic = T === 'cta' || (T === 'cover' && !c.image && c.images) ? (c.images || MOSAIC) : null;
   const photo = c.image && !mosaic ? c.image : null;
-  // Cover styles (c.cover): default indigo duotone; 'photo' keeps the photo in full colour; 'paper' puts the photo over a light panel
+  // Cover styles (c.cover): default indigo duotone; 'photo' keeps the photo in full colour under a brand tint; 'vivid' keeps it clear, darkening only behind the text; 'paper' puts the photo over a light panel
   // (or, with no photo, a light typographic cover); 'colour' is the duotone on the accent's ground (set through c.ground).
   const paperCover = T === 'cover' && c.cover === 'paper' && !land;
-  const layout = mosaic ? 'mosaic' : photo ? (T === 'cover' && !paperCover ? 'duotone' : land ? 'split' : 'band') : 'plain';
+  const layout = mosaic ? 'mosaic' : photo ? ((T === 'cover' && !paperCover) || c.full ? 'duotone' : land ? 'split' : 'band') : 'plain';
   const dark = c.theme ? c.theme === 'dark' : paperCover ? false : ['cover', 'cta'].includes(T) || layout === 'duotone' || layout === 'split';
   const padX = (story ? 92 : 76) * u;
   const bandH = paperCover ? (story ? 760 : c.size === 'square' ? 440 : 560) : story ? 820 : c.size === 'square' ? 520 : 660;   // story: 820 × 1.14 ≈ 935px   // never taller than the press images can fill without heavy upscaling
@@ -148,6 +149,7 @@ ${story && T === 'cover' ? `h1.big{font-size:${170 * u}px;line-height:.95}` : ''
 ${layout === 'split' ? `h1{font-size:${58 * u}px}h1.big{font-size:${70 * u}px}.body{font-size:${28 * u}px}.left .main{gap:${20 * u}px}.value{font-size:${Math.min(220, Math.floor(1050 / Math.max(4, String(c.value || '').length))) * u}px}` : ''}
 ${layout === 'split' && c.fit === 'contain' ? '.right:before{display:none}' : ''}
 ${layout === 'mosaic' && T === 'cover' ? `.mosaic div{filter:saturate(.9)!important}.over.mos{background:linear-gradient(180deg,color-mix(in srgb,var(--indigo) 62%,transparent) 0%,color-mix(in srgb,var(--indigo) 48%,transparent) ${land ? 30 : 38}%,color-mix(in srgb,var(--indigo) 86%,transparent) ${land ? 62 : 68}%,color-mix(in srgb,var(--indigo-deep) 96%,transparent) 100%)!important}` : ''}
+${layout === 'duotone' && c.cover === 'vivid' ? `.duo{filter:none}.duo-tint{background:linear-gradient(180deg,rgba(12,12,22,.45) 0%,rgba(12,12,22,0) 16%,rgba(12,12,22,0) ${story ? 44 : 36}%,rgba(12,12,22,.7) ${story ? 64 : 58}%,rgba(12,12,22,.93) 100%)!important}.duo-tint:before{display:none}` : ''}
 ${layout === 'duotone' && c.cover === 'photo' ? `.duo{filter:none}.duo-tint{background:linear-gradient(180deg,color-mix(in srgb,var(--indigo) 55%,transparent) 0%,color-mix(in srgb,var(--indigo) 35%,transparent) 36%,color-mix(in srgb,var(--indigo) 84%,transparent) 64%,color-mix(in srgb,var(--indigo-deep) 96%,transparent) 100%)!important}.duo-tint:before{display:none}` : ''}
 ${accentCss(c, dark, u)}
 </style></head><body><div class="card">${body}</div>
