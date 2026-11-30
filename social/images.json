@@ -342,6 +342,22 @@
       "credit": "GITEX GLOBAL",
       "shows": "Service robots on a stand at GITEX GLOBAL, earlier edition",
       "source": "https://www.gitex.com/media/gitex-global-media"
+    },
+    "/media/social/rak-al-marjan-promenade.jpg": {
+      "credit": "Tashmetova808, CC BY-SA 4.0",
+      "shows": "Palm-lined promenade on Al Marjan Island, Ras Al Khaimah (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sea_view,_Marjan_island,_Ras_al_Khaimah,_UAE.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "illustrative": true
+    },
+    "/media/social/sharjah-towers.jpg": {
+      "credit": "Mueed Ahmed, CC BY-SA 4.0",
+      "shows": "Sharjah towers on Khalid Lagoon (scene-setting, not a deployment)",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Sharjah_city.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "illustrative": true
     }
   }
 }

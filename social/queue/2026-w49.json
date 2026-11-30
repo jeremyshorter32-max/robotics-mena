@@ -58,10 +58,10 @@
           "body": "CaoCao's MoU with RAKTA, with K2's operator LUMO. No fleet size or start date yet.",
           "foot": "Source: Gasgoo, 25 Nov 2026",
           "page": "2/5",
-          "image": "/media/social/rak-al-marjan-island.jpg",
+          "image": "/media/social/rak-al-marjan-promenade.jpg",
           "full": true,
           "cover": "vivid",
-          "focus": "center 85%"
+          "focus": "center 30%"
         },
         {
           "template": "signal",
@@ -71,10 +71,10 @@
           "body": "Keeta Drone and the SPARK research park agree to explore trials and air corridors. No trial date yet.",
           "foot": "Source: Sharjah24, 24 Nov 2026",
           "page": "3/5",
-          "image": "/media/social/sharjah-skyline.jpg",
+          "image": "/media/companies/keeta-drone.jpg",
           "full": true,
           "cover": "vivid",
-          "focus": "center 72%"
+          "caption": true
         },
         {
           "template": "signal",
@@ -108,8 +108,8 @@
           "body": "Follow Robotics MENA and join the weekly brief at roboticsmena.com",
           "images": [
             "/media/brief/qatar-robotaxi-phase2.jpg",
-            "/media/social/rak-al-marjan-island.jpg",
-            "/media/social/sharjah-skyline.jpg",
+            "/media/social/rak-al-marjan-promenade.jpg",
+            "/media/companies/keeta-drone.jpg",
             "/media/social/nasa-lunar-outpost-pegasus.jpg"
           ]
         }
@@ -640,10 +640,10 @@
           "body": "CaoCao's MoU with RAKTA, with K2's operator LUMO. No fleet size or start date yet.",
           "foot": "Source: Gasgoo, 25 Nov 2026",
           "page": "2/5",
-          "image": "/media/social/rak-al-marjan-island.jpg",
+          "image": "/media/social/rak-al-marjan-promenade.jpg",
           "full": true,
           "cover": "vivid",
-          "focus": "center 85%"
+          "focus": "center 30%"
         },
         {
           "template": "signal",
@@ -653,10 +653,10 @@
           "body": "Keeta Drone and the SPARK research park agree to explore trials and air corridors. No trial date yet.",
           "foot": "Source: Sharjah24, 24 Nov 2026",
           "page": "3/5",
-          "image": "/media/social/sharjah-skyline.jpg",
+          "image": "/media/companies/keeta-drone.jpg",
           "full": true,
           "cover": "vivid",
-          "focus": "center 72%"
+          "caption": true
         },
         {
           "template": "signal",
@@ -690,8 +690,8 @@
           "body": "Follow Robotics MENA and join the weekly brief at roboticsmena.com",
           "images": [
             "/media/brief/qatar-robotaxi-phase2.jpg",
-            "/media/social/rak-al-marjan-island.jpg",
-            "/media/social/sharjah-skyline.jpg",
+            "/media/social/rak-al-marjan-promenade.jpg",
+            "/media/companies/keeta-drone.jpg",
             "/media/social/nasa-lunar-outpost-pegasus.jpg"
           ]
         }
@@ -897,8 +897,8 @@
           "foot": "Swipe for clue 1 →",
           "images": [
             "/media/social/doha-west-bay-night.jpg",
-            "/media/social/rak-al-marjan-island.jpg",
-            "/media/social/sharjah-skyline.jpg",
+            "/media/social/rak-al-marjan-promenade.jpg",
+            "/media/social/sharjah-towers.jpg",
             "/media/social/riyadh-skyline-dusk.jpg"
           ]
         },
@@ -935,9 +935,9 @@
           "title": "**Ras Al Khaimah**, UAE",
           "body": "CaoCao and RAKTA, with K2's operator LUMO. No start date yet.",
           "foot": "Source: Gasgoo, 25 Nov 2026",
-          "image": "/media/social/rak-al-marjan-island.jpg",
+          "image": "/media/social/rak-al-marjan-promenade.jpg",
           "cover": "vivid",
-          "focus": "center 85%"
+          "focus": "center 30%"
         },
         {
           "template": "signal",
@@ -954,9 +954,9 @@
           "title": "**Sharjah**, UAE",
           "body": "Keeta Drone and SPARK. No trial date yet.",
           "foot": "Source: Sharjah24, 24 Nov 2026",
-          "image": "/media/social/sharjah-skyline.jpg",
+          "image": "/media/social/sharjah-towers.jpg",
           "cover": "vivid",
-          "focus": "center 72%"
+          "focus": "center 35%"
         },
         {
           "template": "signal",
@@ -984,8 +984,8 @@
           "handles": "@roboticsmena",
           "images": [
             "/media/social/doha-west-bay-night.jpg",
-            "/media/social/rak-al-marjan-island.jpg",
-            "/media/social/sharjah-skyline.jpg",
+            "/media/social/rak-al-marjan-promenade.jpg",
+            "/media/social/sharjah-towers.jpg",
             "/media/social/riyadh-skyline-dusk.jpg"
           ]
         }
@@ -1177,10 +1177,10 @@
           "title": "Robotaxi pilots: **signed**, not started",
           "foot": "Source: Gasgoo, 25 Nov 2026",
           "page": "3/6",
-          "image": "/media/social/rak-al-marjan-island.jpg",
+          "image": "/media/social/rak-al-marjan-promenade.jpg",
           "full": true,
           "cover": "vivid",
-          "focus": "center 85%"
+          "focus": "center 30%"
         },
         {
           "template": "signal",
@@ -1189,10 +1189,10 @@
           "title": "Delivery drones: **signed**, not flying yet",
           "foot": "Source: Sharjah24, 24 Nov 2026",
           "page": "4/6",
-          "image": "/media/social/sharjah-skyline.jpg",
+          "image": "/media/social/sharjah-towers.jpg",
           "full": true,
           "cover": "vivid",
-          "focus": "center 72%"
+          "focus": "center 35%"
         },
         {
           "template": "signal",
@@ -1226,7 +1226,7 @@
           "images": [
             "/media/brief/qatar-robotaxi-phase2.jpg",
             "/media/social/nasa-lunar-outpost-pegasus.jpg",
-            "/media/social/sharjah-skyline.jpg",
+            "/media/social/sharjah-towers.jpg",
             "/media/social/gitex-hall-led-ceiling.jpg"
           ]
         }
