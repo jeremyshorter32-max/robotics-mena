@@ -68,8 +68,8 @@ Every post either teaches one fact or sends people to one record. Never post opi
   Friday: a poll or events of the week.
 - **Growth levers:**
   1. **Tag every company, operator and agency mentioned** (with @). They reshare, and their followers see us. This is our biggest lever.
-  2. **Use the page's monthly follow invites in full.** Invite the owner's 1st-degree connections in robotics, energy, construction, health, government and VC.
-  3. **Founder amplification:** the owner reposts each post from their personal profile with one line of their own, within the first hour.
+  2. **Page-only growth (owner's choice, Dec 2026):** the page grows without the owner's personal profile. No follow invites (they go out in the admin's name), no reposts from the personal profile. Growth comes from tagging, the page's own comments on Gulf posts, cross-links from the site, newsletter and other platforms, and events.
+  3. **Comment as the page every weekday:** 2 or 3 thoughtful comments on Gulf and MENA posts, drafted by the Community agent.
   4. Put the link in the **first comment**, not the post, and say "link in the comments".
   5. Comment on the posts of companies we cover within an hour of them publishing (the Community agent drafts the comments).
 - **Copy:** a hook under 210 characters, then a short body with line breaks, 3 to 5 hashtags at the end. No emoji walls.
