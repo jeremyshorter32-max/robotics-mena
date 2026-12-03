@@ -15,8 +15,8 @@
         "category": null,
         "at": "2026-11-14T00:00:00.000Z"
       },
-      "checked_at": "2026-12-02T14:28:25.165Z",
-      "consecutive_blocked": 25,
+      "checked_at": "2026-12-03T18:52:58.361Z",
+      "consecutive_blocked": 26,
       "manual_check_alerted": true
     },
     "symantec|roboticsmena.com": {
@@ -32,8 +32,8 @@
         "category": null,
         "at": "2026-11-14T00:00:00.000Z"
       },
-      "checked_at": "2026-12-02T14:28:25.357Z",
-      "consecutive_blocked": 18,
+      "checked_at": "2026-12-03T18:52:58.606Z",
+      "consecutive_blocked": 19,
       "manual_check_alerted": true
     },
     "mcafee|roboticsmena.com": {
@@ -49,10 +49,10 @@
         "category": null,
         "at": "2026-11-14T00:00:00.000Z"
       },
-      "checked_at": "2026-12-02T14:28:25.662Z",
-      "consecutive_blocked": 18,
+      "checked_at": "2026-12-03T18:52:58.752Z",
+      "consecutive_blocked": 19,
       "manual_check_alerted": true
     }
   },
-  "updated_at": "2026-12-02T14:28:25.663Z"
+  "updated_at": "2026-12-03T18:52:58.753Z"
 }
