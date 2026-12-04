@@ -15,8 +15,8 @@
         "category": null,
         "at": "2026-11-14T00:00:00.000Z"
       },
-      "checked_at": "2026-12-03T18:52:58.361Z",
-      "consecutive_blocked": 26,
+      "checked_at": "2026-12-04T14:01:59.373Z",
+      "consecutive_blocked": 27,
       "manual_check_alerted": true
     },
     "symantec|roboticsmena.com": {
@@ -54,5 +54,5 @@
       "manual_check_alerted": true
     }
   },
-  "updated_at": "2026-12-03T18:52:58.753Z"
+  "updated_at": "2026-12-04T14:01:59.374Z"
 }
