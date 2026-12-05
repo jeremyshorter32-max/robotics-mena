@@ -5289,5 +5289,22 @@
     "mena_source": "PR Newswire (CaoCao press release)",
     "mena_source_url": "https://www.prnewswire.com/apac/news-releases/caocao-inc-and-abu-dhabi-investment-office-sign-mou-to-advance-autonomous-driving-and-launch-robotaxi-in-the-middle-east-302610133.html",
     "mena_date": "2025-11-10"
+  },
+  {
+    "id": "flynow",
+    "name": "FlyNow",
+    "name_ar": "فلاي ناو",
+    "country": "SA",
+    "category": "drone",
+    "stage": "seed",
+    "summary": "Riyadh-headquartered developer of the eCopter, a compact electric VTOL aircraft that flies automatically on set routes with no pilot on board, in passenger, 200kg cargo and firefighting versions; founded in Austria in 2019, it moved its global HQ to Riyadh in 2026.",
+    "summary_ar": "شركة مقرها الرياض تطوّر «إي كوبتر»، وهي طائرة كهربائية صغيرة بإقلاع وهبوط عموديين تطير آلياً على مسارات محددة دون طيار على متنها، بنسخ للركاب ولشحن حتى 200 كغ ولمكافحة الحرائق؛ تأسست في النمسا عام 2019 ونقلت مقرها العالمي إلى الرياض في 2026.",
+    "website": "https://flynow.sa",
+    "logo": "/media/logos/flynow.png",
+    "source": "FlyNow press release",
+    "source_url": "https://flynow.sa/newsroom/press-releases/flynow-moves-global-hq-to-riyadh",
+    "added": "2026-12-05",
+    "hq": "SA",
+    "hq_city": "Riyadh"
   }
 ]
