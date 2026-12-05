@@ -15,3 +15,7 @@
 - **Visitors, November:** 58 page views from 27 unique visitors (38 mobile, 20 desktop). The peak was about 21 views on 22 Nov, the eve of Big 5. Custom button clicks: 0.
 - **Visitor job functions:** product management 44.8%, business development 12.1%, IT 6.9%, research 5.2%, operations 5.2%.
 - **Pace:** the 31 Dec milestone is 600 LinkedIn followers. At 26 followers and about 7 a week, the page is well behind it.
+
+## Followers, 5 Dec 2026 (owner screenshot)
+- 45 followers, up from 26 on 2 Dec. 17 joined in the 7 days to 3 Dec (up 41.7% on the week before), all organic.
+- About 10 joined on 1 Dec alone: the day after the redesigned weekly-brief carousel and the first day of daily comments as the page.
