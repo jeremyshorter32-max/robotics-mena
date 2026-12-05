@@ -12,3 +12,6 @@
   `EXCLUDED_COUNTRIES` in the validator).
 - **Social:** plan, voice and set-up in `social/` (start with `social/README.md`); agents are the `social-*` skills. Posts are drafted into
   `social/queue/<week>.json`, checked by `node scripts/social.mjs validate`, and approved in the admin portal. The agents never post, reply or follow.
+- **Pull requests:** the owner merges every PR; agents never merge. Whenever you open a PR, give the owner a ready-to-paste Claude in Chrome
+  prompt in a ```text block: open the PR URL, check "This branch has no conflicts with the base branch", click "Merge pull request" then
+  "Confirm merge", wait for "Merged", don't delete the branch, and report back.
