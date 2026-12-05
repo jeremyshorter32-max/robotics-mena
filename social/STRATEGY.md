@@ -119,6 +119,12 @@ Every post either teaches one fact or sends people to one record. Never post opi
 | Daily (owner) | 10 to 20 minutes | Post the replies, Reddit comments and Stories by hand |
 | 1st of month | Strategist | Monthly review against the milestones, then update this plan |
 
+**Standing call to action: "Add your deployment" (owner, 5 Dec 2026).** Once a week, one post on each of LinkedIn and Instagram
+ends with: *Missing a robot at work in the region? Tell us: roboticsmena.com/submit*. Put the link in the LinkedIn `first_comment`,
+say "link in bio" on Instagram, and use the full link on X. The Community agent adds an invitation to share deployments (with the
+submit link in a reply) when commenting on a founder's or operator's post about its own robots. Every submission is verified
+from primary sources before it is listed.
+
 ## 6. Rules every agent follows
 1. **Editorial rules from the site apply:** primary source and a date for every fact; never Israeli companies, the Israeli flag or Israeli
    sources; no defence or weapons makers while that decision is open (BACKLOG); never get around paywalls or bot blocks.
