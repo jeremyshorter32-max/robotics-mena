@@ -50,8 +50,7 @@ Brand files for every profile are in `brand/social/` (made by `node scripts/soci
 1. Upload `banner-linkedin.png` as the cover and the avatar as the logo.
 2. Tagline (≤120): `The MENA robotics desk: verified deployments, companies, policy and events across the Middle East & North Africa.`
 3. Custom button: *Visit website* → `https://roboticsmena.com/?utm_source=linkedin&utm_medium=social&utm_campaign=page`
-4. **Invite connections:** page admin view → *Grow* → *Invite to follow*. Do it on the 1st of every month, when the credits reset.
-5. Add Robotics MENA as your current position (founder or editor) so the page shows on your profile.
+4. **Keep the owner's personal profile separate (owner's choice, Dec 2026).** Don't add Robotics MENA as a position, don't repost page posts from the personal profile, and don't use *Invite to follow*: LinkedIn sends those invitations in the admin's name. Revisit only if the owner asks.
 
 ## 5. Scheduler
 - **Buffer, free plan:** connect LinkedIn (the page), Instagram (business) and X. That's 3 channels and 10 queued posts per channel, enough for a week.
