@@ -97,3 +97,5 @@ then validate, render and open a small pull request titled "Social (breaking): <
 ## Rules
 CLAUDE.md applies: no Israeli companies, flag or sources (the validator checks this); no defence or weapons makers while that is open; no politics.
 Follow `social/VOICE.md`. Never invent a quote, number, date or handle.
+Each week, end one LinkedIn post and one Instagram post with the "Add your deployment" line from `social/STRATEGY.md` section 5
+(link to roboticsmena.com/submit: in `first_comment` on LinkedIn, "link in bio" on Instagram).

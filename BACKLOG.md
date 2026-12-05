@@ -175,6 +175,10 @@ Plan: `social/STRATEGY.md`. Agents: `.claude/skills/social-{analyst,strategist,c
   none is clearly driven by a profiled programme, so none was linked.
 - [x] **Supplier map coordinates** (13 Nov 2026): Mountain View added; the build warns when an international
   supplier's HQ city has no coordinates.
+- [ ] **Lead: EgyRobo (Egypt), from the owner, 5 Dec 2026.** Founder David Beshara says on LinkedIn that EgyRobo helped update Egypt's
+  industrial and import rules, including how robots are classified under HS codes; his photo shows a KUKA arm branded EgyRobo.
+  Not in the database yet. Next weekly scan: find primary sources (company site, Egyptian government or press) for what EgyRobo
+  builds or integrates and any named deployments; add the company and deployments only if they verify. No defence work.
 
 ## Features
 

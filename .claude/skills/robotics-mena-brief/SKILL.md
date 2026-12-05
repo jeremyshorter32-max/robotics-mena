@@ -81,7 +81,7 @@ an older item, say when it happened.
 6. **Policy watch.** 2–3 one-line items, each with a source link.
 7. **On the calendar.** 3–5 items (event · city · dates) within the next 90 days.
 8. **Also noted.** 4–6 one-liners, each with a linked source.
-9. **Close.** A line pointing to the archive, map and database; the standing line (independent, ad-free, every item sourced to a named
+9. **Close.** A line pointing to the archive, map and database; an invitation to send us a deployment we have missed (roboticsmena.com/submit); the standing line (independent, ad-free, every item sourced to a named
    primary source); and "Forward this to someone tracking the region".
 
 Template: `.claude/skills/robotics-mena-brief/assets/body.template.html`. `scripts/brief-body.mjs` fills it; do not hand-write the HTML.
